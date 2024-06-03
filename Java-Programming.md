@@ -28,3 +28,16 @@ James Gosling and Patrick Naughton initiated the Java language project in 1991 a
 - **APIs and Web Services**
 - **Automation Testing**
 - **Artificial Intelligence (AI) and Machine Learning (ML)**
+
+# Java Editions
+In the Java programming language, there are three types of editions are there.
+- **JSE:** JAVA STANDARD EDITION: java standard edition provides the basic core functionality of the Java programming language. The core Java concept is called JSE which is especially used to develop a standalone application or desktop application.
+- **JEE:** JAVA ENTERPRISE EDITION: java enterprise edition is especially used to develop web and enterprise applications. On enterprise platforms, JEE is widely used for developing enterprise-level applications.
+- **JME:** JAVA MICRO EDITION: java micro edition is used to develop mobile device applications or we can say that Android development is the JME of Java language.
+
+**JDK:** JAVA DEVELOPMENT KIT: this provides an environment to develop and run a Java application. So we have to install JDK first.
+
+**JRE:** JAVA RUNTIME ENVIRONMENT:  this provides an environment only to run a Java application. Once you install the JDK automatically JRE will create.
+
+**JVM:** JAVA VIRTUAL MACHINE: JVM is an interpreter who is responsible for running a Java program one statement at a time. JVM provides a Java execution engine that executes the Java source code.
+
