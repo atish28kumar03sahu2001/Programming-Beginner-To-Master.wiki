@@ -5,11 +5,11 @@ HTML stands for HyperText Markup Language. It is the standard markup language us
 
 This is the document-type declaration. It informs the web browser that the document is an `HTML5` document. It ensures that the web page is rendered in standards-compliant mode.
 
-`<html lang="en">`
+`<html lang="en"></html>`
 
 The `<html>` tag is the root element of an HTML document. It encompasses all other elements in the document. The `lang= "en"` attribute specifies the language of the document (in this case, English). This helps search engines and browsers understand the primary language of the content.
 
-`<head>`
+`<head></head>`
 
 The `<head>` tag contains meta information about the HTML document. This includes metadata, links to stylesheets, and the document's title.
 
@@ -37,12 +37,10 @@ This meta tag controls the layout on mobile browsers. The `width=device-width` p
 
 The `<title>` tag sets the title of the web page. This title appears in the browser's title bar or tab and is used by search engines as the title of the search results.
 
-`<body>`
+`<body></body>`
 
 The `<body>` tag contains the content of the HTML document that is visible to users. It includes text, images, links, tables, and other elements that are displayed on the web page.
 
 `Welcome To HTML Programming Language`
 
 This is the actual content of the web page. It is plain text that will be displayed to the user within the body of the HTML document.
-
-
