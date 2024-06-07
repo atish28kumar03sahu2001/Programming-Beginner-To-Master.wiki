@@ -10,7 +10,7 @@
 
 `union(|)` is used to use multiple data types for a single variable. Syntax `let a: string | number = "mop";` or `let b = <string|number|boolean> 25;`
 
-`intersection()`
+`intersection()` intersection type in TypeScript combines multiple types into one. The resulting type will have all the properties of the intersected types. 
 
 ## Type vs Interface
 
