@@ -1,4 +1,4 @@
-## Different Types Of Types In TypeScript
+## Different Types Of Types In TypeScript [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/a7962b6e7d7e49fe97bae89a74b9b165c2bc0326/TypeScript/src/Tscript1.ts)
 
 `number` is used to use only numerical type numbers. Syntax `let variable_name:number = 123456;` or `let variable_name = <number>789012;`.
 
@@ -12,7 +12,7 @@
 
 `intersection()` intersection type in TypeScript combines multiple types into one. The resulting type will have all the properties of the intersected types. 
 
-## Type vs Interface
+## Type vs Interface [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/a7962b6e7d7e49fe97bae89a74b9b165c2bc0326/TypeScript/src/Tscript2.ts)
 
 In TypeScript, both type and interface are used to define custom types, but they have some differences and specific use cases.
 
