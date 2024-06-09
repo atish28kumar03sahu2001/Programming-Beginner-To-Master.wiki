@@ -47,12 +47,20 @@ An operator performs an action on one or more operands. There are three types of
 
 an operator that acts on one operand is called a unary operator.
 
-### INCREMENT & DECREMENT OPERATOR
+### Increment & Decrement Operator [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/82dcb92d84ad83d2b0bc51c6eef3e99af07e2315/Java/Java5.java) [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/82dcb92d84ad83d2b0bc51c6eef3e99af07e2315/Java/Java6.java)
 
-The increment decrement operator can be applied to all integers and floating point data types. This can be used prefix (--x, ++x) or postfix(x--, x++).
+The increment decrement operator can be applied to all integers and floating point data types. This can be used as a `prefix (--x, ++x) or postfix(x--, x++)`. The value will be stored in the corresponding variables in the pre-increment and pre-decrement first operation. In post-increment and post-decrement, the first value will be stored in the corresponding variables after that the operation will be performed on the respective values.
 
-### Ternary Operator
+### Ternary Operator [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/82dcb92d84ad83d2b0bc51c6eef3e99af07e2315/Java/Java7.java)
 
-Ternary operators are applied to three operands. This conditional operator (? :) decides based on the first expression, which of the two expressions to be evaluated.
+Ternary operators are applied to three operands. This conditional operator `(? :)` decides based on the first expression, which of the two expressions to be evaluated.
 
+### Binary Operator [Click Here]()
 
+1. Arithmetic Operator `(+,-,*,/,%)`
+2. Relational Operator `(>, <, >=, <=, ==, !=,)`
+3. Assignment Operator `(+=, -=, *= , /=, %=, |=, &=, ^=, ||=, &&=, >>=, <<=, >>>=)`
+4. Shift Operator `(>>, <<, >>>)`
+5. Conditional Operator `(||, &&)`
+6. Logical Operator `(|, &, ^, !)`
+7. Bitwise Operator `(|, &, ^, ~)`
