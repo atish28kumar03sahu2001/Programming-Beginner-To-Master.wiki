@@ -1,4 +1,4 @@
-## Comments & Statements In JavaScript [Click Here]()
+## Comments & Statements In JavaScript [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/aaac434ad10f110ff0973823e1cbc3e712a233c0/JavaScript/JS2.js)
 
 In every programming, comment lines are used to describe the source code. During the execution of the programming, the translator ignores the comment lines and only translates the source code statements from the programming file. Comments are of two types `Single Line Comment` & `Multi Line Comment`. Single-line comments are used for small descriptions and single statements of code. For writing the single line comment you need to add `//` before the line starts. Example: `//this is a single-line comment.
 
@@ -6,11 +6,11 @@ Multi-line comments are used for large descriptions. Generally, we used the mult
 
 In programming we write multiple lines of code to execute that program so during writing the program generally we write the program in a block or use single line source code. During the block, we use `{` at starting of the block and use `}` at the end of the block. But in the case of single-line source code, each line is called a statement. During coding it is mandatory to use `;` at the end of the single-line source code.
 
-## First JavaScript Program [Click Here]()
+## First JavaScript Program [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/51604bdc273926800242879865cc9a822d2e3b52/JavaScript/JS1.js)
 
 Hello World program. in this program, you need to print Hello World in the console. To print the hello world in JavaScript just you need to write `console.log(“hello world”);` For execution in any terminal or command prompt(cmd) the syntax is `node filename.js`.
 
-## User Input In JavaScript [Click Here]()
+## User Input In JavaScript [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/aaac434ad10f110ff0973823e1cbc3e712a233c0/JavaScript/JS3.js)
 
 In JavaScript, you can capture user input from various sources, such as forms, keyboard events, or mouse clicks. Form Input is to capture user input from a form, you can use the input element along with event listeners. Keyboard Input You can capture keyboard input using the keydown, keypress, or keyup events.
 
