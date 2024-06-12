@@ -12,7 +12,7 @@ Primitive data types are the most basic data types available in Java. They are p
 
 3. int: size: `32-bit`, range: `-2^31 to 2^31 - 1`
 
-4. long: size: `64-bit`, range: `-2^63 to 2^63 - 1`
+4. Long: size: `64-bit`, range: `-2^63 to 2^63 - 1`
 
 5. float: size: `32-bit` IEEE 754 floating point, range: `±3.40282347E+38F` (up to 6-7 decimal digits)
 
@@ -38,7 +38,7 @@ Non-primitive data types, also known as reference types, are more complex data t
 
 ## Operators In Java
 
-An operator performs an action on one or more operands. There are three types of operators used in Java language.
+An operator acts on one or more operands. There are three types of operators used in Java language.
 1. UNARY OPERATOR
 2. TERNARY OPERATOR
 3. BINARY OPERATOR
@@ -64,3 +64,37 @@ Ternary operators are applied to three operands. This conditional operator `(? :
 5. Conditional Operator `(||, &&)` [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/51604bdc273926800242879865cc9a822d2e3b52/Java/Java11.java)
 6. Logical Operator `(|, &, ^, !)` [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/51604bdc273926800242879865cc9a822d2e3b52/Java/Java10.java)
 7. Bitwise Operator `(|, &, ^, ~)` [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/51604bdc273926800242879865cc9a822d2e3b52/Java/Java12.java)
+
+## Literals & Type Casting In Java
+
+### Literals [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/1889ad1ef5a7cdd2909e1530f3fff1026a84ba55/Java/Java15.java)
+
+A literal is a value that can be passed to a variable or constant in a program. literals can be numeric, boolean, character, string, or null literals. Literals are represented in binary, decimal, octal, and hexadecimal notation. These literals can be assigned to all numeric types in Java including char data type. 
+
+1. Binary Literals Binary literals are the combination of 0’s and 1’s. binary literals can be assigned to variables and must be prefixed with “0b”/”0B”.
+
+2. Octal Literals In the case of octal literal we have to specify the value must be prefixed with zero(0) and the digits from 0 to 7.
+
+3. HexaDecimal Literals In hexadecimal literals are prefixed with “0x” or “0X”. the digits 0 to 9 and A to F.
+
+4. Integer Literals these are by default int. To define them as long data types we can place a suffix of “L” or “l” after the number for instance. At Java version 7 onwards the readability of literals can be enhanced by using underscore with numeric literals.
+
+5. Char Literals a single character is enclosed in single quotes. You can also use the prefix “\u” followed by four hexadecimal digits representing the 16-bit Unicode character. 
+
+6. Boolean Literal this specified as either true or false. By default, it takes the value true or false. 
+
+7. Null Literals the null literal is assigned to object reference variables.
+
+8. String Literals consist of zero or more characters within double quotes.
+
+### Type Casting In Java [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/1889ad1ef5a7cdd2909e1530f3fff1026a84ba55/Java/Java16.java)
+
+It is defined as when one type of value is assigned to another type of variable known as type casting. It is two types `implicit type casting` and `explicit type casting`.
+
+**Implicit type casting**
+
+when the type conversion between two data types is done automatically known as implicit type casting. Automatic type conversion will take place when the destination data type is larger than the source data type. `byte -> char -> int -> long -> float -> double`
+
+**Explicit type casting** 
+
+when two data types are not compatible or the source type is larger than the destination data type then we must use a cast. `double -> float -> long -> int -> short -> byte`
