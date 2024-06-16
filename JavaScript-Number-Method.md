@@ -1,4 +1,4 @@
-## Number Methods
+## Number Methods [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/528f4a11e63a8ac86466be91d49cb274136b636d/JavaScript/JS48.js)
 
 1. isFinite(): It determines whether the given value is a finite number.
 
@@ -16,7 +16,7 @@
 
 8. toString(): it returns the given number in the form of String.
 
-## Math Object & Methods In JavaScript
+## Math Object & Methods In JavaScript [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/528f4a11e63a8ac86466be91d49cb274136b636d/JavaScript/JS49.js) [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/528f4a11e63a8ac86466be91d49cb274136b636d/JavaScript/JS50.js) [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/528f4a11e63a8ac86466be91d49cb274136b636d/JavaScript/JS51.js)
 
 1. Math.PI: Represents the ratio of the circumference of a circle to its diameter (approximately 3.14159).
 
