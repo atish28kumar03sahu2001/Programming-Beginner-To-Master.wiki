@@ -38,3 +38,53 @@ The window object represents a window in the browser. An object of the window is
 6. JS CAN REACT TO ALL EXISTING HTML EVENTS ON THE PAGE
 
 7. JS CAN CREATE NEW HTML EVENTS IN THE PAGE
+
+## Select Element Using DOM [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/16e61085b26fb72b9f55f66cb3aa21ef16aac2b2/DOM_BOM/script1.js)
+
+1. **getElementById()**  Selects a single element by its unique ID. A single-element object (or null if no element is found).  Ideal when you know the specific ID of an element.
+
+2. **getElementByClassName()** Selects multiple elements by their class name. A live HTMLCollection of elements. Suitable for selecting elements that share the same class.
+
+3. **getElementByTagName()** Selects multiple elements by their tag name (e.g., div, p). A live HTMLCollection of elements. Useful when you want to select all elements of a specific type.
+
+4. **getElementByName()** Select elements by the value of their name attribute. A live NodeList of elements. Commonly used for form elements with the same name attribute.
+
+5. **querySelector()** Selects the first element that matches a CSS selector. A single-element object (or null if no element is found). Versatile method for selecting the first matching element using any valid CSS selector.
+
+6. **querySelectorAll()** Selects all elements that match a CSS selector. A static NodeList of elements.  Ideal for selecting all elements that match a specific CSS selector.
+
+### Key Difference
+
+1. **Single vs. Multiple Elements** getElementById() and querySelector() select a single element. getElementsByClassName(), getElementsByTagName(), getElementsByName(), and querySelectorAll() select multiple elements.
+
+2. **Return Types** getElementById() and querySelector() return a single element object. getElementsByClassName() and getElementsByTagName() return a live HTMLCollection. getElementsByName() returns a live NodeList. querySelectorAll() returns a static NodeList.
+
+3. **Live vs. Static Collections** getElementsByClassName(), getElementsByTagName(), and getElementsByName() return live collections that automatically update when the document changes. querySelectorAll() returns a static collection that does not update when the document changes.
+
+4. **CSS Selectors** querySelector() and querySelectorAll() can use any valid CSS selector, providing more flexibility. getElementById(), getElementsByClassName(), getElementsByTagName(), and getElementsByName() have specific criteria for selection (ID, class name, tag name, and name attribute, respectively).
+
+## Other DOM Concepts [Click here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/16e61085b26fb72b9f55f66cb3aa21ef16aac2b2/DOM_BOM/script2.js) [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/16e61085b26fb72b9f55f66cb3aa21ef16aac2b2/DOM_BOM/script3.js)
+
+1. Traverse Element
+
+2. Change HTML(Inner HTML) In JS Fetch HTML Element & Change HTML Element 
+
+3. Create & Append Element
+
+4. Insert Before In JS 
+
+5. Remove Child Element In Js
+
+6. Replace Element In JS
+
+7. Insert Adjacent Element In JS
+
+8. Change Attribute & Inline Style Through JS
+
+9. Document Object Model Events
+
+10. Change CSS Class & Width & Height Of Element
+
+11. Remove EventListener
+
+12. Page Load Events DOMContentLoaded & load Event
