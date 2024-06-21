@@ -88,3 +88,25 @@ The window object represents a window in the browser. An object of the window is
 11. Remove EventListener
 
 12. Page Load Events DOMContentLoaded & load Event
+
+## Mouse Events In JS [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/cdc0470861de5c515691ede200bc62805f306486/DOM_BOM/index1.html)
+
+1. onclick: This event fires when an element is clicked. It's one of the most commonly used events. Used for handling click actions, like submitting forms, opening links, or triggering JavaScript functions.
+
+2. oncontextmenu: This event fires when the right mouse button is clicked on an element, opening the context menu (the menu that appears when you right-click). Used to create custom context menus or prevent the default context menu from appearing.
+
+3. ondblclick: This event fires when an element is double-clicked. Used for actions that should occur on a double-click, like text editing or zooming in on an image.
+
+4. onmousedown: This event fires when the mouse button is pressed down on an element. Used to handle the start of a mouse interaction, such as starting a drag operation.
+
+5. onmouseup: This event fires when the mouse button is released over an element. Used to handle the end of a mouse interaction, such as completing a drag operation.
+
+6. onmouseover: This event fires when the mouse pointer is moved onto an element. Used for hover effects, such as changing styles or displaying tooltips. 
+
+7. onmouseout: This event fires when the mouse pointer is moved out of an element. Used to revert hover effects or perform actions when the mouse leaves an element.
+
+## Key Events [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/cdc0470861de5c515691ede200bc62805f306486/DOM_BOM/index2.html)
+
+1. keydown Event: The keydown event fires when a key is pressed down. Used to detect when a key is initially pressed. This event is useful for initiating actions as soon as the user presses a key, such as starting a key hold action or handling shortcuts.
+
+2. keyup Event: The keyup event fires when a key is released. Used to detect when a key is released. This event is useful for actions that should occur after the key press is completed, such as validating input or submitting a form.
