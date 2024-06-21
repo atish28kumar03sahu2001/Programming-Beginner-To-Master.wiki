@@ -110,3 +110,32 @@ The window object represents a window in the browser. An object of the window is
 1. keydown Event: The keydown event fires when a key is pressed down. Used to detect when a key is initially pressed. This event is useful for initiating actions as soon as the user presses a key, such as starting a key hold action or handling shortcuts.
 
 2. keyup Event: The keyup event fires when a key is released. Used to detect when a key is released. This event is useful for actions that should occur after the key press is completed, such as validating input or submitting a form.
+
+## Event Bubbling [Click Here]()
+
+Event bubbling is a type of event propagation where the event starts from the target element and bubbles up to the root element (typically the document or window).
+
+When an event occurs on an element, it first triggers the event handlers on that element. Then the event bubbles up to its parent element, triggering any event handlers on the parent. This process continues until the event reaches the topmost ancestor (usually the document or window).
+
+In the event bubbling model the event starts at the most specific element and then flows upward toward the least specific element(the document or even window.) When you click button click the button, the click event occurs in the following order. Ex: button, div with the id container, body, html, document
+
+## Event Capturing [Click Here]()
+
+Event capturing (also known as event trickling) is a type of event propagation where the event starts from the root element and is captured down to the target element.
+
+The event triggers the root element first. It then moves down the DOM tree, triggering event handlers on each element down to the target element. Finally, the event reaches the target element. 
+
+In the event-capturing model, an event starts at the least specific element and flows downward toward the most specific element. When you click the button, the click event occurs in the following order. Ex: document, html, body, div with id container, button
+
+### Difference Between Event Bubbling & Event Capturing
+
+1. Event Bubbling: Executes from the target element up to the root.
+
+2. Event Capturing: Executes from the root down to the target element.
+
+3. By default, most event listeners are set to use bubbling.
+
+4. event.stopPropagation(): Stops the event from bubbling or capturing further.
+
+5. event.stopImmediatePropagation(): Stops the event from bubbling or capturing and prevents other handlers from executing on the same element.
+
