@@ -111,7 +111,7 @@ The window object represents a window in the browser. An object of the window is
 
 2. keyup Event: The keyup event fires when a key is released. Used to detect when a key is released. This event is useful for actions that should occur after the key press is completed, such as validating input or submitting a form.
 
-## Event Bubbling [Click Here]()
+## Event Bubbling [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/5fa480c33b029b753f2fda6ab0be9d85b670407d/DOM_BOM/Index3.html)
 
 Event bubbling is a type of event propagation where the event starts from the target element and bubbles up to the root element (typically the document or window).
 
@@ -119,7 +119,7 @@ When an event occurs on an element, it first triggers the event handlers on that
 
 In the event bubbling model the event starts at the most specific element and then flows upward toward the least specific element(the document or even window.) When you click button click the button, the click event occurs in the following order. Ex: button, div with the id container, body, html, document
 
-## Event Capturing [Click Here]()
+## Event Capturing [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/5fa480c33b029b753f2fda6ab0be9d85b670407d/DOM_BOM/index4.html)
 
 Event capturing (also known as event trickling) is a type of event propagation where the event starts from the root element and is captured down to the target element.
 
@@ -139,3 +139,60 @@ In the event-capturing model, an event starts at the least specific element and 
 
 5. event.stopImmediatePropagation(): Stops the event from bubbling or capturing and prevents other handlers from executing on the same element.
 
+### preventDefault() [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/5fa480c33b029b753f2fda6ab0be9d85b670407d/DOM_BOM/index5.html)
+
+The preventDefault() method in JavaScript prevents the default action that belongs to the event from being executed. For instance, if a form submission event is triggered, using preventDefault() can stop the form from being submitted to the server. This method is commonly used to override default behaviors such as form submissions, link clicks, or any other HTML element actions.
+
+1. When you need to handle form submissions via JavaScript (e.g., AJAX).
+
+2. When you want to create custom behaviors for links or buttons.
+
+3. When you want to control or block certain default browser actions (e.g., right-click context menu).
+
+4. Using preventDefault() will only stop the default action associated with the event. It does not stop the event from propagating (bubbling or capturing) through the DOM. To stop propagation, use event.stopPropagation().
+
+5. Not all events have default actions. For those that do not, preventDefault() has no effect.
+
+### Browser Object Model (BOM) Window
+
+1. window.innerHeight
+
+2. window.innerWidth
+
+3. window.outerHeight
+
+4. window.outerWidth
+
+5. window.open('https://www.youtube.com/', "YouTube", "height = 500, width = 500");
+
+6. Location Object (location.href, location.pathname, location.protocol, location.port)
+
+7. Screen Object (screen.width, screen.height, screen.colorDepth, screen.orientation)
+
+8. Navigation Object (navigator.appName, navigator.appVersion, navigator.appCodeName, navigator.cookieEnabled, navigator.userAgent, navigator.platform, navigator.javaEnabled())
+
+### Document Objcet
+
+1. document
+
+2. document.domain
+
+3. document.URL
+
+4. document.title
+
+5. document.doctype
+
+6. document.head
+
+7. document.body
+
+8. document.all
+
+9. document.all[10]
+
+10. document.forms
+
+11. document.links
+
+12. document.images
