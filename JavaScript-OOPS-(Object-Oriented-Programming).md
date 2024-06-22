@@ -176,19 +176,19 @@ When a class extends another class, the super keyword is used to call the constr
 
 2. In Methods: You can use super.methodName() to call a method defined in the parent class.
 
-### Public Keyword In OOP [Click Here]()
+### Public Keyword In OOP [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/b1b63902b00742c89ca2e533a47ecb90286586ab/OOPS%20JS/OOP13.js)
 
 Public properties and methods are accessible from anywhere. They are part of the object's interface and can be accessed and modified outside the class.
 
-Accessible from outside the class. Can be modified by external code. Defined without any special prefix. Accessible from anywhere. Part of the object's public interface. No special prefix needed.
+Accessible from outside the class. Can be modified by external code. Defined without any special prefix. Accessible from anywhere. Part of the object's public interface. No special prefix is needed.
 
-### Private Keyword In OOP [Click Here]()
+### Private Keyword In OOP [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/b1b63902b00742c89ca2e533a47ecb90286586ab/OOPS%20JS/OOP14.js)
 
 Private properties and methods are only accessible within the class they are defined. They are used to encapsulate data and hide implementation details from the outside world. In JavaScript, private members are declared using the # prefix.
 
 Not accessible from outside the class. Cannot be modified directly by external code. Defined with a # prefix. Only accessible within the class. Encapsulate data and hide implementation details. Defined with a # prefix.
 
-### Static Keyword In OOP [Click Here]()
+### Static Keyword In OOP [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/b1b63902b00742c89ca2e533a47ecb90286586ab/OOPS%20JS/OOP15.js)
 
 Static properties and methods are not tied to instances of the class. Instead, they belong to the class itself and are accessed on the class rather than on instances of the class. They are useful for utility functions that are related to the class but do not operate on instance data.
 
