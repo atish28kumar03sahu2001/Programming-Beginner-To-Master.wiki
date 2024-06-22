@@ -86,23 +86,23 @@ The communication between the objects is referred to as message passing. Message
 
 ## Object-Oriented Programming With JavaScript
 
-### JavaScript Classes [Click Here]()
+### JavaScript Classes [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/9e33f20b9572a30afe092c5a0281728aa519d644/OOPS%20JS/OOP1.js)
 
 In JS classes are a special type of function. We can define the class just like function declarations and function expressions. The JavaScript class contains various class members within a body including methods or constructors. The class is executed in strict mode. So the code containing the silent error or mistake throws an error. The class contains two components: [class declaration] [class expressions]
 
-### Class Declaration [Click Here]()
+### Class Declaration [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/9e33f20b9572a30afe092c5a0281728aa519d644/OOPS%20JS/OOP2.js)
 
 A class can be defined by using a class declaration. A class keyword is used to declare a class with any particular name. according to JavaScript naming conventions. The name of the class always starts with an uppercase letter.
 
-### Class Expression [Click Here]()
+### Class Expression [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/9e33f20b9572a30afe092c5a0281728aa519d644/OOPS%20JS/OOP3.js)
 
 Another way to define a class is by using a class expression. Here it is not mandatory to assign the name of the class so, the class expression can be named or unnamed the class expression allows us to fetch the class name however this will not be possible with class declaration.
 
-### JavaScript OOP Objects [Click Here]()
+### JavaScript OOP Objects [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/9e33f20b9572a30afe092c5a0281728aa519d644/OOPS%20JS/OOP4.js)
 
 An object is the instance of a class. An object is a basic run-time entity in the object-oriented system. The object may represent a person, place, a bank account, or any items the program can handle. Objects of a class will have the same attributes and behavior that are defined in that class. 
 
-### JavaScript Objects [Click Here]()
+### JavaScript Objects [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/9e33f20b9572a30afe092c5a0281728aa519d644/OOPS%20JS/OOP5.js)
 
 A JS object can entity having state and behavior JavaScript is an object-based language. everything is an object in JavaScript. JavaScript is template-based not class-based here we don’t create a class to get the object but we directly create objects. There are 3 ways to create objects [By Object Literal] [By Creating an Instance Of an Object Directly] [By Using an Object Constructor]
 
@@ -114,7 +114,7 @@ JS is an Object-based language. Everything is an Object in JavaScript. JS is tem
 
 3. Object Constructor
 
-### JavaScript Object Method [Click Here]()
+### JavaScript Object Method [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/9e33f20b9572a30afe092c5a0281728aa519d644/OOPS%20JS/OOP6.js) [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/9e33f20b9572a30afe092c5a0281728aa519d644/OOPS%20JS/OOP7.js) [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/9e33f20b9572a30afe092c5a0281728aa519d644/OOPS%20JS/OOP8.js) [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/9e33f20b9572a30afe092c5a0281728aa519d644/OOPS%20JS/OOP9.js)
 
 1. Object.assign() This method is used to copy enumerable and own properties from a source object to a target object.
 
@@ -134,7 +134,7 @@ JS is an Object-based language. Everything is an Object in JavaScript. JS is tem
 
 9. Object.getOwnPropertyNames() This method returns an array of all properties found.
 
-10. Object.getOwnPropertySymbols() This method returns an array of all its own symbol key properties.
+10. Object.getOwnPropertySymbols() This method returns an array of its symbol key properties.
 
 11. Object.getPrototypeOf() This method returns the prototype of the specified object.
 
@@ -146,12 +146,50 @@ JS is an Object-based language. Everything is an Object in JavaScript. JS is tem
 
 15. Object.isSealed() This method determines if an object is sealed.
 
-16. Object.keys() This method returns an array of a given object's own property names.
+16. Object.keys() This method returns an array of a given object's property names.
 
 17. Object.preventExtensions() This method is used to prevent any extensions of an object.
 
 18. Object.setPrototypeOf() This method sets the prototype of a specified object to another Object.
 
-19. Object.seal() This method prevents new properties from being added and marks all existing properties as non-configurable.
+19. Object.seal() This method prevents adding new properties and marks all existing properties as non-configurable.
 
 20. Object.values() This method returns an array of values.
+
+### JavaScript Prototype Object [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/9e33f20b9572a30afe092c5a0281728aa519d644/OOPS%20JS/OOP10.js)
+
+In js a prototype-based language that facilitates thte objects to acquire properties and features from one another here each object contains a prototype object. `classname.prototype.methodName`
+
+In js each object contains a prototype object that acquires properties and methods from it. Again an objects prototype object may contain a prototype object that also acquires properties and methods and so on it it can be seen as prototype chaining.
+
+### Constructor In OOPS JS [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/a8a893966a967a92dd6e0070f4116247172d8613/OOPS%20JS/OOP11.js)
+
+A JS Constructor method is a special type of method which is used to initialize and create an Object. it is called when memory is allocated for an Object. The constructor keyword is used to declare a constructor method. The class can contain one constructor method only. JS allows us to use parent class constructor through super keyword.
+
+### Super Keyword [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/a8a893966a967a92dd6e0070f4116247172d8613/OOPS%20JS/OOP12.js)
+
+The super keyword in JavaScript is used to call the constructor of a parent class and to access its methods. This is particularly useful when working with inheritance, allowing a subclass to leverage and extend the functionality of its superclass.
+
+When a class extends another class, the super keyword is used to call the constructor of the parent class. This is necessary to properly initialize the properties inherited from the parent class. The super keyword can also be used to call methods of the parent class from the subclass.
+
+1. In Constructors: When you extend a class, you must call super() in the constructor of the subclass before you can use this.
+
+2. In Methods: You can use super.methodName() to call a method defined in the parent class.
+
+### Public Keyword In OOP [Click Here]()
+
+Public properties and methods are accessible from anywhere. They are part of the object's interface and can be accessed and modified outside the class.
+
+Accessible from outside the class. Can be modified by external code. Defined without any special prefix. Accessible from anywhere. Part of the object's public interface. No special prefix needed.
+
+### Private Keyword In OOP [Click Here]()
+
+Private properties and methods are only accessible within the class they are defined. They are used to encapsulate data and hide implementation details from the outside world. In JavaScript, private members are declared using the # prefix.
+
+Not accessible from outside the class. Cannot be modified directly by external code. Defined with a # prefix. Only accessible within the class. Encapsulate data and hide implementation details. Defined with a # prefix.
+
+### Static Keyword In OOP [Click Here]()
+
+Static properties and methods are not tied to instances of the class. Instead, they belong to the class itself and are accessed on the class rather than on instances of the class. They are useful for utility functions that are related to the class but do not operate on instance data.
+
+Accessible on the class itself, not on instances. Defined using the static keyword. Useful for defining utility or helper functions. Belong to the class itself, not instances. Accessed on the class. Defined using the static keyword.
