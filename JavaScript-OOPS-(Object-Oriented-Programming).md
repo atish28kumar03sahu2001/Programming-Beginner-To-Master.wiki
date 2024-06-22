@@ -1,0 +1,157 @@
+## Object-Oriented Programming
+
+OOP is a programming paradigm that deals with the concept of objects to build programs and software applications. OOP such as programming allows a mode of modularizing programs by forming separate memory areas for data as well as functions that are used as objects for making copies of modules as per the requirement. OOP refers to languages that use objects in programming. The aim of Object Oriented Programming aims to implement real-world problem-solving.
+
+### Elements In OOP
+
+1. Class
+
+2. Object
+
+3. Method
+
+4. Data Binding
+
+5. Encapsulation
+
+6. Polymorphism
+
+7. Abstraction
+
+8. Inheritance
+
+9. Delegation
+
+10. Message Passing
+
+### Class
+
+A class is a collection of similar objects having common behavior and properties. A class is a user-defined datatype which is the collection of dissimilar of data and functions, method a class is a template or framework using which objects are created for a single class, there can be any number of objects. 
+
+Class is defined as a blueprint from an object. The description of several similar objects is also called a class. Classes are logical. A class is also defined as a new data type, a user-defined type that contains two things data members and methods.
+
+### Object
+
+An object is the instance of a class. An object is a basic run-time entity in the object-oriented system. The object may represent a person, place, a bank account, or any items the program can handle. Objects of a class will have the same attributes and behavior that are defined in that class. 
+
+The only difference between objects would be the value of attributes, which may vary. Objects in real life as well as programming can be physical, conceptual, or software. Objects have unique identities, states, and behaviors. Attributes define the data for an object. 
+
+The response of an object when subjected to simulation is called its behavior. Behavior defines what can be done with the objects and may manipulate the attributes of an object. Behavior actually determines the way an object interacts with other objects.
+
+### Method
+
+It defines the ability of an object it is an entity through which an can object interact with the external environment. If the dog is an object then bark, eat, and run are methods of dog. It is similar to a function in any other programming language. None of the methods can be declared outside the class. all methods have a name that starts with a lowercase character.
+
+### Abstraction
+
+It is the process of representing essential features without including the unnecessary in a single unit. Abstraction means displaying only essential information and hiding the details. Data abstraction refers to providing only essential information about the data to the outside world, hiding the background details or implementation. The objects that help to perform abstraction are encapsulated.
+
+### Inheritance
+
+It is the process in which a new class is created by inheriting of property and behavior of one or more existing classes. The existing class is known as the base class/parent class. The newly created class is known as the derived class/child class/sub-class. 
+
+Inheritance is the way to adapt the characteristics of one class into another class. When a class inherits another class it has all the properties of the base class and it adds some new properties of its own. Inheritance aids in reusability. 
+
+When we create a class, it can be distributed to other programmers which they can use in their programs is called reusability. A programmer can use a base class with or without modifying it. He can derive a child class from a parent class and then add some additional features to his class.
+
+### Encapsulation
+
+It is the process of combining the data member and member function into a single unit. The process of binding the data procedures into objects to hide them from the outside world is called encapsulation. Encapsulation is also called data hiding. It provides to restrict anyone from directly altering the data. The data is hidden from the outside world and as a result, it is protected. The details that are not useful for other objects that should be hidden from them are called Encapsulation.
+
+### Data Binding
+
+It is the process of connecting one program to another that is to be executed in a replay to a call. When the type of the object is determined at compiled time(by the compiler), it is known as static binding. If there is any private, final, or static method in a class, there is static binding. When the type of the object is determined at compile time is known as static binding. When the type of the object is determined at run-time, it is known as dynamic binding.
+
+The binding that can be resolved at compile time by the compiler is known as static or early binding. The binding of all the static, private, and final methods is done at compile-time. In Dynamic binding compiler doesn’t decide the method to be called. Overriding is a perfect example of dynamic binding. In overriding both parent and child classes have the same method.
+
+1. **Static Binding** It takes place at compile time which is referred to as early binding. It uses overloading more precisely the operator overloading method. it takes place using normal function. real objects never use static binding.
+
+2. **Dynamic Binding** It takes place at runtime so it is referred to as late binding. It uses overriding methods. It takes place using virtual functions. Real objects use dynamic binding.
+
+### Polymorphism
+
+The word polymorphism comes from the words poly (many) and morphos(forms). Polymorphism is the process and mechanism in which the same entity behaves differently in different situations. The (+) operator in Java is however an exception as it can be used for the addition of two integers as well as a concatenation of two Strings or an integer with a String.
+
+1. **Static Polymorphism / Compile-Time / Early Binding** When polymorphism is achieved during compile-time then it is known as static polymorphism. Example: function overloading, operator overloading, constructor overloading.
+
+2. **Dynamic Polymorphism / Run-Time / Late Binding** When polymorphism is achieved during run-time & execution time then it is known as dynamic polymorphism. Example: function overriding.
+
+### Delegation
+
+When the object of one class will act as the data member[variable] in another class then such composition of the object is delegation. Delegation is simply passing a duty off to someone/something else. Delegation can be an alternative to inheritance. Delegation means that you use an object of another class as an instance variable, and forward messages to the instance. Delegation can be viewed as a relationship between objects where one object forwards certain method calls to another object, called its delegate.
+
+### Message Passing
+
+The communication between the objects is referred to as message passing. Message passing in Java is like sending an object i.e. message from one thread to another thread. It is used when threads do not have shared memory and are unable to share monitor semaphores or any other shared variables to communicate.
+
+## Object-Oriented Programming With JavaScript
+
+### JavaScript Classes [Click Here]()
+
+In JS classes are a special type of function. We can define the class just like function declarations and function expressions. The JavaScript class contains various class members within a body including methods or constructors. The class is executed in strict mode. So the code containing the silent error or mistake throws an error. The class contains two components: [class declaration] [class expressions]
+
+### Class Declaration [Click Here]()
+
+A class can be defined by using a class declaration. A class keyword is used to declare a class with any particular name. according to JavaScript naming conventions. The name of the class always starts with an uppercase letter.
+
+### Class Expression [Click Here]()
+
+Another way to define a class is by using a class expression. Here it is not mandatory to assign the name of the class so, the class expression can be named or unnamed the class expression allows us to fetch the class name however this will not be possible with class declaration.
+
+### JavaScript OOP Objects [Click Here]()
+
+An object is the instance of a class. An object is a basic run-time entity in the object-oriented system. The object may represent a person, place, a bank account, or any items the program can handle. Objects of a class will have the same attributes and behavior that are defined in that class. 
+
+### JavaScript Objects [Click Here]()
+
+A JS object can entity having state and behavior JavaScript is an object-based language. everything is an object in JavaScript. JavaScript is template-based not class-based here we don’t create a class to get the object but we directly create objects. There are 3 ways to create objects [By Object Literal] [By Creating an Instance Of an Object Directly] [By Using an Object Constructor]
+
+JS is an Object-based language. Everything is an Object in JavaScript. JS is template-based based not class-based. Here we don’t create a class to get the object, but we directly create Objects. There are 3 ways to create Objects.
+
+1. Object Literal
+
+2. Instance Of Object
+
+3. Object Constructor
+
+### JavaScript Object Method [Click Here]()
+
+1. Object.assign() This method is used to copy enumerable and own properties from a source object to a target object.
+
+2. Object.create() This method is used to create a new object with the specified prototype object and properties.
+
+3. Object.defineProperty() This method is used to describe some behavioral attributes of the property.
+
+4. Object.defineProperties() This method is used to create or configure multiple object properties.
+
+5. Object.entries() This method returns an array with arrays of the key-value pairs.
+
+6. Object.freeze() This method prevents existing properties from being removed.
+
+7. Object.getOwnPropertyDescriptor() This method returns a property descriptor for the specified property of the specified object
+
+8. Object.getOwnPropertyDescriptors() This method returns all own property descriptors of a given object.
+
+9. Object.getOwnPropertyNames() This method returns an array of all properties found.
+
+10. Object.getOwnPropertySymbols() This method returns an array of all its own symbol key properties.
+
+11. Object.getPrototypeOf() This method returns the prototype of the specified object.
+
+12. Object.is() This method determines whether two values are the same value.
+
+13. Object.isExtensible() This method determines if an Object is extensible.
+
+14. Object.isFrozen() This method determines if an object was frozen.
+
+15. Object.isSealed() This method determines if an object is sealed.
+
+16. Object.keys() This method returns an array of a given object's own property names.
+
+17. Object.preventExtensions() This method is used to prevent any extensions of an object.
+
+18. Object.setPrototypeOf() This method sets the prototype of a specified object to another Object.
+
+19. Object.seal() This method prevents new properties from being added and marks all existing properties as non-configurable.
+
+20. Object.values() This method returns an array of values.
