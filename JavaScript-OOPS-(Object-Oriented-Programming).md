@@ -164,7 +164,7 @@ In js each object contains a prototype object that acquires properties and metho
 
 ### Constructor In OOPS JS [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/a8a893966a967a92dd6e0070f4116247172d8613/OOPS%20JS/OOP11.js)
 
-A JS Constructor method is a special type of method which is used to initialize and create an Object. it is called when memory is allocated for an Object. The constructor keyword is used to declare a constructor method. The class can contain one constructor method only. JS allows us to use parent class constructor through super keyword.
+A JS Constructor method is a special type of method that is used to initialize and create an Object. it is called when memory is allocated for an Object. The constructor keyword is used to declare a constructor method. The class can contain one constructor method only. JS allows us to use parent class constructor through the super keyword.
 
 ### Super Keyword [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/a8a893966a967a92dd6e0070f4116247172d8613/OOPS%20JS/OOP12.js)
 
@@ -193,3 +193,62 @@ Not accessible from outside the class. Cannot be modified directly by external c
 Static properties and methods are not tied to instances of the class. Instead, they belong to the class itself and are accessed on the class rather than on instances of the class. They are useful for utility functions that are related to the class but do not operate on instance data.
 
 Accessible on the class itself, not on instances. Defined using the static keyword. Useful for defining utility or helper functions. Belong to the class itself, not instances. Accessed on the class. Defined using the static keyword.
+
+### Encapsulation In JS OOP [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/066651c1c009d3ad04b4f53e4e817cf29d183d5b/OOPS%20JS/OOP16.js)
+
+Encapsulation is one of the core concepts in Object-Oriented Programming (OOP). It refers to the bundling of data (attributes) and methods (functions) that operate on the data into a single unit or class, and restricting direct access to some of the object's components, which can prevent the accidental modification of data. In JavaScript, encapsulation can be achieved using several techniques, including closures and classes.
+
+The js Encapsulation is a process of binding the data with the functions acting on the data. it allows us to control the data and validate to achieve encapsulation in JavaScript. Use the var keyword to make data members private. Use setter methods to set the data and getter methods to get the data. the encapsulation allows us to handle an object using the following properties.
+
+JavaScript classes, introduced in ES6, provide a more structured way to achieve encapsulation. You can use the class syntax and private fields to encapsulate data.
+
+### Benefits Of Encapsulation
+
+1. **Improved Maintainability:** By restricting access to certain parts of an object, encapsulation makes it easier to modify and maintain code without affecting other parts of the program.
+
+2. **Increased Security:** Encapsulation hides the internal state of an object from the outside world, protecting it from unintended or harmful modifications.
+
+3. **Enhanced Reusability:** Encapsulated code can be reused more easily since it isolates functionality within self-contained units.
+
+4. **Clearer Structure:** Encapsulation helps to clearly define the boundaries and responsibilities of different parts of a program, making the codebase easier to understand and manage.
+
+### Method Overloading [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/066651c1c009d3ad04b4f53e4e817cf29d183d5b/OOPS%20JS/OOP17.js)
+
+Method overloading refers to the ability to define multiple methods with the same name but different parameters within the same scope. While JavaScript does not support method overloading natively like some other languages (e.g., Java), you can simulate it using a combination of default parameters, the arguments object, or rest parameters.
+
+### Method Overriding [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/066651c1c009d3ad04b4f53e4e817cf29d183d5b/OOPS%20JS/OOP18.js)
+
+Method overriding allows a subclass to provide a specific implementation for a method that is already defined in its superclass. The overridden method in the subclass should have the same name and parameters as the method in the superclass.
+
+**_In JavaScript, true method overloading (as seen in languages like Java or C++) is not directly supported. JavaScript functions do not natively support multiple signatures. However, you can achieve a similar effect by using techniques like checking the number and types of arguments within a single function. Here's a detailed explanation of how to simulate method overloading in JavaScript._**
+
+### Difference Between Method Overloading & Overriding
+
+**Method Overloading**
+
+1. Involves multiple methods with the same name but different parameters. Achieved within the same class.
+
+2. Not natively supported in JavaScript; can be simulated using default parameters, the arguments object, or rest parameters.
+
+**Method Overriding**
+
+1. Involves redefining a method in a subclass that is already defined in its superclass. Natively supported in JavaScript using class inheritance.
+
+2. Provides specific implementation for a method in a subclass, enhancing or modifying the behavior of the superclass method.
+
+### JavaScript Inheritance [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/066651c1c009d3ad04b4f53e4e817cf29d183d5b/OOPS%20JS/OOP19.js)
+
+The js inheritance is a mechanism that allows us to create new classes based on already existing classes. It provides flexibility to the child class to reuse the methods and variables of the parent class. the javascript extends keyword is used to create a child class based on a parent class. it facilitates the child class to acquire all the properties and behavior of its parent class.
+
+**Key Points**
+
+It maintains an IS-A relationship. The extends keyword is used in class expressions or class declarations. Using extends keywords we can acquire all the properties and behavior of the inbuilt object as well as custom classes. We can also use a prototype-based approach to achieve inheritance.
+
+### Polymorphism In OOP [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/066651c1c009d3ad04b4f53e4e817cf29d183d5b/OOPS%20JS/OOP20.js)
+
+Polymorphism is a core concept of an object-oriented paradigm that provides a way to perform a single action in different forms it provides an ability to call the same method on different javascript objects as js is not a type-safe language we can pass any type of data members with the methods.
+
+### JavaScript Abstraction [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/066651c1c009d3ad04b4f53e4e817cf29d183d5b/OOPS%20JS/OOP21.js)
+
+An abstraction is a way of hiding the implementation details and showing only the functionality to the users. In other words. It ignores the irrelevant details and shows only the required ones. We cannot create an instance of an abstract class it reduces the duplication of code.
+
