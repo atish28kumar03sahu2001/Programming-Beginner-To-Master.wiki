@@ -66,3 +66,45 @@ Local scope in JavaScript refers to the scope that is created within a function.
 Local scope is the context within which a variable is accessible, defined by the boundaries of a function. Variables declared with var, let, or const inside a function are confined to that function and are not visible or accessible from outside the function. 
 
 Variables declared within a JavaScript function, become LOCAL to the function. Local variables have Function Scope: They can only be accessed from within the function. Since local variables are only recognized inside their functions, variables with the same name can be used in different functions. Local variables are created when a function starts and deleted when the function is completed.
+
+## Difference Between this.a & window.a
+
+### Scope [Click Here]()
+
+`this.variable_name` typically refers to a variable within the context of an object or a function, depending on the current execution context. `window.variable_name` refers to a variable in the global scope and is attached to the `window` object in a browser environment.
+
+### Context [Click Here]()
+
+`this.variable_name` is context-dependent and can change based on the context in which it is used. It often refers to an object or instance. `window.variable_name` is always in the global context and refers to a global variable.
+
+### Implicit Object Binding [Click Here]()
+
+`this.variable_name` is often used with object methods to access properties and values within the object. It's bound to the object the method is called on. `window.variable_name` is a direct reference to a global variable in the browser's global object.
+
+### Function Execution [Click Here]()
+
+Within a function, `this.variable_name` refers to a variable within the object or instance the function was called on. `window.variable_name` is available globally within the function but might not necessarily be defined there.
+
+### Variable Declaration [Click Here]()
+
+`this.variable_name` assumes that `variable_name` is already declared as a property of the object or function's context. `window.variable_name` directly accesses a global variable, and it doesn't need to be declared with `var`, `let`, or `const`.
+
+### Global Namespace [Click Here]()
+
+`this.variable_name` doesn't add variables to the global namespace; they are limited to the object's scope or function's context. `window.variable_name` adds variables to the global namespace, which can lead to naming conflicts and pollution.
+
+### Use In Function [Click Here]()
+
+`this.variable_name` is often used within object methods to access or modify properties of the object. `window.variable_name` can be accessed and modified within functions but is generally avoided to prevent global namespace pollution.
+
+### Strict Mode [Click Here]()
+
+In strict mode, using `this.variable_name` without a defined object context may result in an error. `window.variable_name` is still accessible in strict mode, but it's considered good practice to avoid it.
+
+### Dynamic Binding [Click Here]()
+
+The value of `this.variable_name` can change dynamically depending on how a function is called, making it useful for methods in object-oriented programming. `window.variable_name` remains a constant reference to the global scope and doesn't change based on function calls.
+
+### Global Object [Click Here]()
+
+`This` within a global context, outside of any function or object, usually refers to the `window` object in a browser environment. `window.variable_name` is a direct reference to a property of the `window` object.
