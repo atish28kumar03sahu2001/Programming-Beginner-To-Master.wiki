@@ -140,3 +140,43 @@ The value of `this.variable_name` can change dynamically depending on how a func
 ### Strict Mode [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/8f94f1c43298693b5925a536c65210313ff0b2df/JavaScript%20More/func23.js)
 
 In strict mode, `this` behaves differently and is often `undefined` in the global context. This is to prevent potential issues and encourage better coding practices. `window` is still accessible in strict mode.
+
+## Fat Arrow Function [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/a165f1771a6104ca19f3815a3adce6f755b23c4a/JavaScript%20More/func24.js)
+
+An arrow function in JavaScript is a concise way to write anonymous functions, also known as lambda functions or fat arrow functions. They were introduced in ECMAScript 6 (ES6) and provide a more concise syntax compared to traditional function expressions. Arrow functions are often used for defining small, single-expression functions.
+
+1. Parameters: These are the input values that the function takes. You can have zero or more parameters. If there are no parameters, you need to include empty parentheses.
+
+2. Arrow(=>): The arrow => separates the parameter list from the function body.
+
+3. Expression: This is the code that gets executed when the arrow function is called. The result of this expression is implicitly returned from the function, which means you don't need to use the return keyword for single expressions.
+
+### Characteristics
+
+They do not have their binding. Instead, they inherit this value from the enclosing lexical context (usually the surrounding function or the global context). They cannot be used as constructor functions to create objects. They cannot have their own arguments object. 
+
+They inherit the arguments from the containing function. Arrow functions are beneficial for short and simple functions and are commonly used in modern JavaScript code for their concise syntax and the way they handle this keyword, making it easier to manage context in certain situations.
+
+## Difference Between Function & Arrow Function
+
+1. This Binding [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/a165f1771a6104ca19f3815a3adce6f755b23c4a/JavaScript%20More/func25.js)
+   * Function Declaration: Binds its own this value, which can vary depending on how the function is called (e.g., with new, call, apply, or bind).
+   * Arrow Function: Lexically captures the this value of the surrounding context (the context in which the arrow function is defined), which means it does not have its own this binding.
+
+2. Argument Object [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/a165f1771a6104ca19f3815a3adce6f755b23c4a/JavaScript%20More/func26.js)
+   * Function Declaration: Has access to the arguments object, which contains all the arguments passed to the function.
+   * Arrow Function: Does not have its own arguments object. Instead, you can use the rest parameter syntax (...args) to gather arguments into an array.
+
+3. Constructor Use [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/a165f1771a6104ca19f3815a3adce6f755b23c4a/JavaScript%20More/func27.js)
+   * Function Declaration: Can be used as a constructor function with the new keyword to create new objects.
+   * Arrow Function: Cannot be used as a constructor. Attempting to use an arrow function with new will result in a runtime error.
+
+4. Use Of Arguments [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/a165f1771a6104ca19f3815a3adce6f755b23c4a/JavaScript%20More/func28.js)
+   * Function Declaration: Can use the arguments object to access all arguments passed to the function, even if they were not declared in the function signature.
+   * Arrow Function: Does not have its own arguments object. If you need to access all arguments passed to an arrow function, you can use the rest parameter syntax (...args).
+
+5. New.target [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/a165f1771a6104ca19f3815a3adce6f755b23c4a/JavaScript%20More/func29.js)
+   * Function Declaration: Can use the arguments object to access all arguments passed to the function, even if they were not declared in the function signature.
+   * Arrow Function: Does not have its own arguments object. If you need to access all arguments passed to an arrow function, you can use the rest parameter syntax (...args).
+
+**_In general, arrow functions are more concise and lexically scoped, making them suitable for many use cases, especially for simple functions and callbacks. However, function declarations offer more flexibility and are necessary in certain situations, such as when you need access to the arguments object or when you want to define a constructor function._**
