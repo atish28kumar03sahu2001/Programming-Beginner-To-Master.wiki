@@ -69,42 +69,74 @@ Variables declared within a JavaScript function, become LOCAL to the function. L
 
 ## Difference Between this.a & window.a
 
-### Scope [Click Here]()
+### Scope [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/9c0720106f926cfe04b1ae77cf673dc192182151/JavaScript%20More/func8.js)
 
 `this.variable_name` typically refers to a variable within the context of an object or a function, depending on the current execution context. `window.variable_name` refers to a variable in the global scope and is attached to the `window` object in a browser environment.
 
-### Context [Click Here]()
+### Context [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/9c0720106f926cfe04b1ae77cf673dc192182151/JavaScript%20More/func9.js)
 
 `this.variable_name` is context-dependent and can change based on the context in which it is used. It often refers to an object or instance. `window.variable_name` is always in the global context and refers to a global variable.
 
-### Implicit Object Binding [Click Here]()
+### Implicit Object Binding [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/9c0720106f926cfe04b1ae77cf673dc192182151/JavaScript%20More/func10.js)
 
 `this.variable_name` is often used with object methods to access properties and values within the object. It's bound to the object the method is called on. `window.variable_name` is a direct reference to a global variable in the browser's global object.
 
-### Function Execution [Click Here]()
+### Function Execution [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/9c0720106f926cfe04b1ae77cf673dc192182151/JavaScript%20More/func11.js)
 
 Within a function, `this.variable_name` refers to a variable within the object or instance the function was called on. `window.variable_name` is available globally within the function but might not necessarily be defined there.
 
-### Variable Declaration [Click Here]()
+### Variable Declaration [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/9c0720106f926cfe04b1ae77cf673dc192182151/JavaScript%20More/func12.js)
 
 `this.variable_name` assumes that `variable_name` is already declared as a property of the object or function's context. `window.variable_name` directly accesses a global variable, and it doesn't need to be declared with `var`, `let`, or `const`.
 
-### Global Namespace [Click Here]()
+### Global Namespace [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/9c0720106f926cfe04b1ae77cf673dc192182151/JavaScript%20More/func13.js)
 
 `this.variable_name` doesn't add variables to the global namespace; they are limited to the object's scope or function's context. `window.variable_name` adds variables to the global namespace, which can lead to naming conflicts and pollution.
 
-### Use In Function [Click Here]()
+### Use In Function [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/9c0720106f926cfe04b1ae77cf673dc192182151/JavaScript%20More/func14.js)
 
 `this.variable_name` is often used within object methods to access or modify properties of the object. `window.variable_name` can be accessed and modified within functions but is generally avoided to prevent global namespace pollution.
 
-### Strict Mode [Click Here]()
+### Strict Mode [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/9c0720106f926cfe04b1ae77cf673dc192182151/JavaScript%20More/func15.js)
 
 In strict mode, using `this.variable_name` without a defined object context may result in an error. `window.variable_name` is still accessible in strict mode, but it's considered good practice to avoid it.
 
-### Dynamic Binding [Click Here]()
+### Dynamic Binding [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/9c0720106f926cfe04b1ae77cf673dc192182151/JavaScript%20More/func16.js)
 
 The value of `this.variable_name` can change dynamically depending on how a function is called, making it useful for methods in object-oriented programming. `window.variable_name` remains a constant reference to the global scope and doesn't change based on function calls.
 
-### Global Object [Click Here]()
+### Global Object [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/9c0720106f926cfe04b1ae77cf673dc192182151/JavaScript%20More/func17.js)
 
 `This` within a global context, outside of any function or object, usually refers to the `window` object in a browser environment. `window.variable_name` is a direct reference to a property of the `window` object.
+
+## Difference Between this & window
+
+### scope [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/8f94f1c43298693b5925a536c65210313ff0b2df/JavaScript%20More/func18.js)
+
+`this`: The value of `this` depends on the context in which it's used. It can vary within different parts of your code, like inside functions, object methods, or event handlers. It usually refers to the object that is currently executing the code.
+
+`window`: The `window` object is the global object in a web browser's environment. It's always accessible globally and contains properties and methods related to the browser's window, such as the `document`, `location`, and `console` objects.
+
+### Context [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/8f94f1c43298693b5925a536c65210313ff0b2df/JavaScript%20More/func19.js)
+
+`this`: The value of `this` is dynamic and depends on how a function or method is called. It is often used to access or modify properties of the object or context in which it's invoked.
+
+`window`: `window` is a fixed reference to the global object. It represents the worldwide context of a browser and doesn't change based on function calls or object methods.
+
+### Object Association [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/8f94f1c43298693b5925a536c65210313ff0b2df/JavaScript%20More/func20.js)
+
+`this`: It is often used within methods of objects to access properties and values of that object. In this context, `this` refers to the object itself. `window`: `window` is not associated with an object but is a top-level object containing all global variables and functions.
+
+### Global Object [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/8f94f1c43298693b5925a536c65210313ff0b2df/JavaScript%20More/func21.js)
+
+`this`: In the global context (outside of any function or object), `this` typically refers to the `window` object in a browser environment. `window` is always a reference to the global object.
+
+### Use In Function [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/8f94f1c43298693b5925a536c65210313ff0b2df/JavaScript%20More/func22.js)
+
+`this`: Used within functions and object methods to access the context in which the function is executed. It can be beneficial in object-oriented programming for method chaining. 
+
+`window`: Can be accessed and modified within functions, but it's not a recommended practice to modify global variables directly to avoid naming conflicts and pollution of the global namespace.
+
+### Strict Mode [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/8f94f1c43298693b5925a536c65210313ff0b2df/JavaScript%20More/func23.js)
+
+In strict mode, `this` behaves differently and is often `undefined` in the global context. This is to prevent potential issues and encourage better coding practices. `window` is still accessible in strict mode.
