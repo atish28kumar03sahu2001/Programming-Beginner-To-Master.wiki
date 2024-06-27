@@ -180,3 +180,68 @@ They inherit the arguments from the containing function. Arrow functions are ben
    * Arrow Function: Does not have its own arguments object. If you need to access all arguments passed to an arrow function, you can use the rest parameter syntax (...args).
 
 **_In general, arrow functions are more concise and lexically scoped, making them suitable for many use cases, especially for simple functions and callbacks. However, function declarations offer more flexibility and are necessary in certain situations, such as when you need access to the arguments object or when you want to define a constructor function._**
+
+## Callback Function [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/80450983cdb12f807beea31708654484c77f29f4/JavaScript%20More/func30.js)
+
+A callback is a function passed as an argument to another function. This technique allows a function to call another function. A callback function can run after another function has finished. 
+
+A callback function is a concept in programming where a function is passed as an argument to another function and is executed at a later time or under certain conditions.  
+
+Callback functions are used in various programming languages, but they are particularly prevalent in JavaScript due to its asynchronous nature.  In JavaScript, a callback function is a function that is passed as an argument to another function and is executed after some operation has been completed. 
+ 
+Callback functions are commonly used in asynchronous programming, where a function needs to wait for an operation (such as data retrieval, file reading, or network requests) to complete before continuing its execution.
+
+Callback functions are essential in JavaScript for handling asynchronous operations like fetching data, event handling, and more. They allow you to write non-blocking code and manage asynchronous flows effectively.
+
+### Callback Hell [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/80450983cdb12f807beea31708654484c77f29f4/JavaScript%20More/func31.js) [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/80450983cdb12f807beea31708654484c77f29f4/JavaScript%20More/func32.js)
+
+Callback hell, also known as the "Pyramid of Doom," refers to the situation that arises in asynchronous JavaScript programming when callbacks are nested within callbacks within callbacks, making the code difficult to read, understand, and maintain. This can happen when dealing with multiple asynchronous operations or when handling error conditions.
+
+### Passing Function As Argument [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/80450983cdb12f807beea31708654484c77f29f4/JavaScript%20More/func33.js)
+
+In many programming languages, functions are treated as first-class citizens, which means they can be assigned to variables, passed as arguments to other functions, and returned from functions just like any other data type. Callback functions take advantage of this feature by allowing you to pass a function as an argument to another function.
+
+## Executing Timing
+
+Callback functions can be executed at different times, depending on the context in which they are used. They can be, `Synchronous Callback` & `Asynchronous Callback`.
+
+### Synchronous Callback [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/d0a4e1dea8188b7245f49efb562099ebece28516/JavaScript%20More/func34.js)
+
+A synchronous callback is a callback that is executed immediately after the completion of the function it is passed to. The function waits for the callback to finish before continuing its execution.
+
+These are executed immediately within the same call stack as the function that uses them. They don't involve asynchronous operations and are typically used for simple operations.
+
+### Asynchronous Callback [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/d0a4e1dea8188b7245f49efb562099ebece28516/JavaScript%20More/func35.js)
+
+An asynchronous callback is a callback that is not executed immediately after the completion of the function it is passed to. Instead, it is queued to be executed at a later point in time. These are executed later, typically after an asynchronous operation like reading a file or making an API request has been completed. Asynchronous callbacks are essential for non-blocking code execution. 
+
+we have an example of both synchronous and asynchronous callback functions. The synchronous forEach method of an array uses a callback function, while the asynchronous setTimeout function uses a callback for delayed execution.
+
+## Anonymous Function [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/d0a4e1dea8188b7245f49efb562099ebece28516/JavaScript%20More/func36.js)
+
+It is a function that does not have any name associated with it. Normally we use the function keyword before the function name to define a function in JavaScript, however, in anonymous functions, we use only the function keyword without the function name. 
+
+An anonymous function is not accessible after its initial creation, it can only be accessed by a variable it is stored in as a function as a value. An anonymous function can also have multiple arguments, but only one expression.
+
+## Self-Executing Function / Immediate Invoked Function [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/d0a4e1dea8188b7245f49efb562099ebece28516/JavaScript%20More/func37.js)
+
+The self-executing anonymous function is a special function that is invoked right after it is defined. There is no need to call this function anywhere in the script. This type of function has no name and hence it is called an anonymous function. The function has a trailing set of parentheses. The parameters for this function could be passed in the parenthesis.
+
+**_Task Queue Javascript can do only one thing at a time. The rest are queued to the task queue waiting to be executed. When we run settimeout, web APIs will run a timer and push the function provided to settimeout to the task queue once the timer ends. These tasks will be pushed to the stack where they can executed._**
+
+## SetTimeout Function [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/d0a4e1dea8188b7245f49efb562099ebece28516/JavaScript%20More/func38.js)
+
+setTimeout is a function in JavaScript used to delay the execution of a function or a piece of code. It takes two arguments: the first argument is the function or code to be executed, and the second argument is the time (in milliseconds) to wait before executing the code. It returns a unique identifier (ID) for the timeout that can be used to cancel the timeout using clearTimeout.
+
+## setInterval Function [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/d0a4e1dea8188b7245f49efb562099ebece28516/JavaScript%20More/func39.js)
+
+setInterval is a function in JavaScript used to repeatedly execute a function or a piece of code at specified intervals. It takes two arguments: the first argument is the function or code to be executed, and the second argument is the interval (in milliseconds) at which the code should be executed. It returns a unique identifier (ID) for the interval that can be used to cancel the interval using clearInterval.
+
+## clearTimeout Function [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/d0a4e1dea8188b7245f49efb562099ebece28516/JavaScript%20More/func40.js)
+
+clearTimeout is a function used to cancel a timeout set by setTimeout. It takes the unique identifier (ID) returned by setTimeout as its argument.
+
+## clearInterval Function [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/d0a4e1dea8188b7245f49efb562099ebece28516/JavaScript%20More/func41.js)
+
+In JavaScript, clearInterval is a function used to cancel a recurring action that was set up using setInterval. It takes the interval ID returned by setInterval as its argument. Once clearInterval is called with this ID, the recurring action will stop.
+
