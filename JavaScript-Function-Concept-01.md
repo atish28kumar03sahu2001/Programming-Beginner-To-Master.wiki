@@ -94,11 +94,15 @@ Synchronous code is executed in the order that it is written. When a statement i
 
 In synchronous programming, code is executed sequentially, one statement at a time. Each statement waits for the previous one to finish before executing. This means that if a function takes a long time to complete, it will block the execution of other code.
 
+Synchronous programming executes tasks sequentially. Each task must complete before the next one begins. Blocking: The next line of code cannot execute until the current one has finished. Simple to Understand: The flow of execution is straightforward, similar to reading a book. Predictable Execution Order: Tasks are executed in the order they appear in the code.
+
 ### Asynchronous Programming [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/2ed466ac879b059ef91f1f3226f09dee6fa58eb9/JavaScript%20More/func65.js)
 
 Asynchronous programming allows multiple operations to be performed concurrently. Instead of waiting for a function to complete before moving on to the next statement, asynchronous functions return immediately, and the rest of the code continues to execute. When the asynchronous operation completes, a callback function handles the result.
 
 Asynchronous programming is commonly used in JavaScript for tasks like fetching data from a server, handling user input, and performing animations, where it's important to keep the user interface responsive. Promises and async/await are modern JavaScript features that make asynchronous code easier to read and write.
+
+Asynchronous programming allows tasks to run concurrently. A task can be initiated and the program can move on to other tasks before the initial one completes. Non-blocking: Tasks can run concurrently, enabling the program to perform other operations while waiting for certain tasks to complete. Complex Control Flow: Requires managing callbacks, promises, or async/await to handle the flow of execution. Unpredictable Execution Order: Tasks may complete out of order, depending on how long each task takes.
 
 ## What Is Difference Between Function Declaration & Function Expression In JavaScript
 
@@ -270,3 +274,43 @@ The bind method creates a new function that, when called, has this keyword set t
 ### Call [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/597cdcbeb6cb6b5fc02d292fc4d90ac86c7c39eb/JavaScript%20More/func84.js)
 
 The call method calls a function with a given value, and arguments are provided individually. Allows you to pass arguments one by one. Useful for calling functions with a specific context and individual arguments.
+
+## Event Loop In JavaScript
+
+The event loop in JavaScript is a fundamental concept that allows for asynchronous programming by handling the execution of multiple operations concurrently without blocking the main thread. It is responsible for executing callbacks and ensuring smooth performance of the JavaScript runtime, especially in environments like the browser or Node.js.
+
+```javascript
+console.log('Start');
+
+setTimeout(() => {
+  console.log('Timeout callback');
+}, 1000);
+
+console.log('End');
+```
+
+### How The Event Loop Works
+
+1. Call Stack: The call stack is a data structure that keeps track of function calls. When a function is called, it's added to the call stack, and when it returns, it's removed from the call stack.
+
+2. Web APIs: In the browser environment, Web APIs provide features such as DOM manipulation, setTimeout, HTTP requests, etc. When asynchronous operations are invoked, they are handled by Web APIs.
+
+3. Callback Queue: Once an asynchronous operation completes, its callback is pushed to the callback queue.
+
+4. Event Loop: The event loop continuously checks the call stack to see if it's empty. If the call stack is empty, it pushes the first callback from the callback queue to the call stack.
+
+```javascript
+console.log('Start');
+
+setTimeout(() => {
+  console.log('Timeout callback');
+}, 0);
+
+Promise.resolve().then(() => {
+  console.log('Promise callback');
+});
+
+console.log('End');
+```
+
+The event loop is a crucial mechanism for handling asynchronous operations in JavaScript, allowing for non-blocking code execution and efficient handling of I/O operations, timers, and more. Understanding the event loop helps in writing better asynchronous code and debugging complex JavaScript applications.
