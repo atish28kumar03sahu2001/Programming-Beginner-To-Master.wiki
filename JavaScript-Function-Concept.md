@@ -245,3 +245,77 @@ clearTimeout is a function used to cancel a timeout set by setTimeout. It takes 
 
 In JavaScript, clearInterval is a function used to cancel a recurring action that was set up using setInterval. It takes the interval ID returned by setInterval as its argument. Once clearInterval is called with this ID, the recurring action will stop.
 
+## Closure In JavaScript [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/22e09c6c8b65005d065caa4e92e252e787f5c3e9/JavaScript%20More/func42.js)
+
+In JavaScript, closure is a fundamental and powerful concept. It occurs when a function "closes over" its surrounding lexical scope, retaining access to the variables, parameters, and functions within that scope even after the outer function has finished executing. Closures are essential for maintaining data encapsulation, creating private variables, and enabling more flexible and modular code.
+
+Closures are a fundamental concept in JavaScript that allows a function to access variables from an enclosing scope, even after the outer function has finished executing. Here's a detailed explanation of closures in JavaScript
+
+### What Is Closure
+
+A closure is a combination of a function and the lexical environment within which that function was declared. It gives you access to an outer function's scope from an inner function.
+
+### How Closure Work
+
+When a function is created, it captures its lexical environment, which consists of all the variables that were in scope at the time the function was created. This environment is retained, allowing the function to access those variables even when it is executed outside their original scope.
+
+### Key Points
+
+1. A closure retains access to its outer scope even after the outer function has finished executing.
+
+2. Closures can lead to memory leaks if not managed properly, especially in long-running applications.
+
+3. They are a powerful feature of JavaScript, enabling encapsulation and data privacy.
+
+## JavaScript Garbage
+
+Garbage collection is a critical process in computer programming, particularly in memory management. It functions as an automated cleanup crew for a program, responsible for identifying and reclaiming memory that is no longer in use or referenced. Imagine a room where you keep adding items. 
+
+Over time, some items become unnecessary or forgotten, cluttering the room. Garbage collection is like a system that periodically checks the room, identifies unneeded items, and clears them out, making space for new items and ensuring efficient memory usage. 
+
+In programming, it helps prevent memory leaks and ensures the program does not use more memory than necessary, improving overall performance and stability. Garbage collection is necessary to prevent eventual memory exhaustion, release memory from out-of-scope variables, and avoid memory leaks.
+
+[Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/22e09c6c8b65005d065caa4e92e252e787f5c3e9/JavaScript%20More/func43.js) 
+
+[Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/22e09c6c8b65005d065caa4e92e252e787f5c3e9/JavaScript%20More/func44.js) 
+
+[Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/22e09c6c8b65005d065caa4e92e252e787f5c3e9/JavaScript%20More/func45.js) 
+
+[Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/22e09c6c8b65005d065caa4e92e252e787f5c3e9/JavaScript%20More/func46.js) 
+
+[Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/22e09c6c8b65005d065caa4e92e252e787f5c3e9/JavaScript%20More/func47.js)
+
+[Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/140791ec0f5a3c8a0b7df7a9631d1c1fb14326c8/JavaScript%20More/func48.js)
+
+### Key Concepts Of JavaScript Garbage Collection
+
+1. JavaScript automatically allocates memory when objects are created and frees it when they are no longer needed. This process is handled by the garbage collector.
+
+2. The primary concept used by garbage collectors is reachability. An object is considered "reachable" if it can be accessed in some way, either directly or indirectly. Reachable objects are not eligible for garbage collection.
+
+3. JavaScript engines use various algorithms to determine which objects are no longer reachable and can be collected. The most common algorithms include: `Mark-and-Sweep`, `Reference Counting`, and `Generational Garbage Collection`.
+
+## Garbage Collection In Practice
+
+1. Memory Leaks
+
+   * Global Variables: Objects referenced by global variables are never collected.
+
+   * Closed-over Variables: Variables captured by closures can cause memory leaks if not managed properly.
+
+   * Event Listeners: If event listeners are not removed properly, they can retain references to objects, preventing their collection.
+
+2. Avoiding Memory Leaks
+
+   * Minimize the use of global variables.
+
+   * Properly manage and clean up event listeners.
+
+   * Use weak references (e.g., WeakMap, WeakSet) for objects that should not prevent garbage collection.
+
+3. Tools For Monitoring
+
+   * Browser Developer Tools: Modern browsers provide developer tools that include memory profiling and heap snapshot features. These tools can help identify memory leaks and understand the behavior of garbage collection.
+
+   * Performance API: The `performance.memory` object provides insight into memory usage in JavaScript environments.
+
