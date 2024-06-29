@@ -276,6 +276,3 @@ ReactDOM.render(<App />, document.getElementById('root'));
 1. Functional Components: Often easier to test because they are plain functions, making them easier to mock and assert against.
 
 2. Class Components: This can be more challenging to test, especially when lifecycle methods are involved, as you may need to mock more complex behavior.
-
-## React Life-Cycle Methods
-
