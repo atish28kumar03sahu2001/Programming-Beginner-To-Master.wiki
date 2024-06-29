@@ -400,3 +400,104 @@ async function handle() {
 }
 handle();
 ```
+
+## Axios In JavaScript
+
+Axios is a popular JavaScript library used for making HTTP requests from a browser or Node.js. It simplifies the process of interacting with APIs, providing an easy-to-use and powerful interface for sending and receiving data.
+
+### Key Features Of Axios
+
+1. Promise-based: Axios uses Promises, which makes it easy to handle asynchronous operations. This allows for cleaner and more manageable code using .then() and .catch() methods.
+
+2. Request Interception: Axios allows you to intercept requests before they are sent and responses before they are handled, providing a way to modify or log requests/responses.
+
+3. Response Transformation: You can transform the response data before it is passed to your then/catch method.
+
+4. Automatic Transformations: It automatically transforms JSON data.
+
+5. Cancellation: Axios supports request cancellation using the CancelToken API.
+
+6. Timeouts: You can set timeouts on requests, which can help handle scenarios where a request might hang indefinitely.
+
+7. Support for Older Browsers: Axios has wide support across different browsers, including older versions of Internet Explorer.
+
+8. Client-Side Support for Protecting Against XSRF: It includes a built-in method to handle Cross-Site Request Forgery (XSRF) attacks.
+
+### Install Axios using npm or include directly in HTML 
+
+`npm install axios`
+
+```html
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+```
+
+### Making A GET Request
+
+```javascript
+axios.get('https://api.example.com/data')
+  .then(response => {
+    console.log(response.data);
+  })
+  .catch(error => {
+    console.error('Error fetching data:', error);
+  });
+```
+
+### Making A POST Request
+
+```javascript
+axios.post('https://api.example.com/data', {
+  name: 'John Doe',
+  age: 30
+})
+  .then(response => {
+    console.log(response.data);
+  })
+  .catch(error => {
+    console.error('Error posting data:', error);
+  });
+```
+
+### Update Example (PUT)
+
+```javascript
+// Update resource using PUT method
+axios.put('https://api.example.com/resource/1', {
+  name: 'Jane Doe',
+  age: 25
+})
+  .then(response => {
+    console.log('Resource updated:', response.data);
+  })
+  .catch(error => {
+    console.error('Error updating resource:', error);
+  });
+```
+
+### Update Example (PATCH)
+
+```javascript
+// Update resource using PATCH method
+axios.patch('https://api.example.com/resource/1', {
+  age: 26
+})
+  .then(response => {
+    console.log('Resource updated:', response.data);
+  })
+  .catch(error => {
+    console.error('Error updating resource:', error);
+  });
+```
+
+### Delete Example
+
+```javascript
+// Delete resource using DELETE method
+axios.delete('https://api.example.com/resource/1')
+  .then(response => {
+    console.log('Resource deleted:', response.data);
+  })
+  .catch(error => {
+    console.error('Error deleting resource:', error);
+  });
+```
