@@ -1,4 +1,4 @@
-# <span style="color: blue;">React Life Cycle Method </span>
+# React Life Cycle Method
 
 In React, the component lifecycle describes the phases a React component goes through from its creation to its removal from the DOM. Understanding the component lifecycle is crucial for managing state, fetching data, and performing side effects in your components. Here's an overview of the component lifecycle in React.
 
