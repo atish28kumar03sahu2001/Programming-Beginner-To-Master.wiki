@@ -1,6 +1,3 @@
-React Hooks and why were they introduced?
-useState, useEffect, useRef, controlled & Uncontrolled component, useCallback, useMemo, useReducer, Context API, Router, Redux, Redux Tool Kit
-
 ## React Hooks Why & Where They Introduced?
 
 React Hooks are functions that let you use state and other React features in functional components. They were introduced in React 16.8 to address several issues with class components, making it easier to reuse logic across components, manage component states, and improve code readability.
@@ -20,7 +17,7 @@ Hooks are the new feature introduced in the React 16.8 version. It allows you to
 ## Rules Using In Hook
 
 1. Always Write It Inside The Component Or Function.
-2. Component name must be PascalCase (First Letter Should Be UpperCase)
+2. Component name must be PascalCase (First Letter Should Be Uppercase)
 3. We Can Directly Import Or We Can Directly Write It Using React.hookName
 4. Don't call Hooks inside loops, conditions, or nested functions.
 
@@ -239,4 +236,73 @@ export const App = () => {
     <p>Total Item: {show.length}</p>
   </>
 }
+```
+## useMemo Hook In React JS
+
+The useMemo hook in React is a performance optimization tool that allows you to memoize the result of a computation. This means that React will remember the result of a function and only recompute it when one of its dependencies changes. This can help prevent expensive calculations from being performed on every render. 
+
+If you have a computationally expensive calculation, you can use useMemo to memoize the result so that the calculation is only performed when necessary. If you want to ensure that an object or function reference stays the same between renders unless certain dependencies change, you can use useMemo to achieve this. This can be useful for avoiding unnecessary re-renders of child components that depend on these objects.
+
+### useMemo Hook Example 01
+
+```jsx
+import React, { useState, useMemo } from 'react';
+const items = ["Maks", "Void", "Lipun", "Sks", "John", "Doe", "Montu"]
+export const App = () => {
+  const [query, setQuery] = useState('');
+  const [sortOrder, setSortOrder] = useState('asc');
+
+  const filteredAndSortedItems = useMemo(() => {
+    console.log('Computing filtered and sorted items');
+    return items
+      .filter(item => item.includes(query))
+      .sort((a, b) => {
+        if (sortOrder === 'asc') return a.localeCompare(b);
+        return b.localeCompare(a);
+      });
+  }, [items, query, sortOrder]);
+
+  return (
+    <div>
+      <input type="text" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search items" />
+      <select value={sortOrder} onChange={(e) => setSortOrder(e.target.value)}>
+        <option value="asc">Ascending</option>
+        <option value="desc">Descending</option>
+      </select>
+      <ul>
+        {filteredAndSortedItems.map((item, index) => (
+          <li key={index}>{item}</li>
+        ))}
+      </ul>
+    </div>
+  );
+};
+```
+
+### useMemo Hook Example 02
+
+```jsx
+import React, { useState, useMemo } from 'react';
+
+const App = () => {
+  const [number, setNumber] = useState(0);
+
+  const squaredNumber = useMemo(() => {
+    console.log('Calculating squared number');
+    return number * number;
+  }, [number]);
+
+  return (
+    <div>
+      <input
+        type="number"
+        value={number}
+        onChange={(e) => setNumber(e.target.value)}
+      />
+      <p>Squared Number: {squaredNumber}</p>
+    </div>
+  );
+};
+
+export default App;
 ```
