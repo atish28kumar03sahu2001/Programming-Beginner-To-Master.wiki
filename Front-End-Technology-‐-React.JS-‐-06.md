@@ -7,7 +7,22 @@ React Hooks are functions that let you use state and other React features in fun
 
 Before Hooks, functional components were stateless and couldn't hold their state or lifecycle methods. To add state or lifecycle methods, developers had to convert them into class components, which could lead to complex and hard-to-maintain code, especially for components that needed both UI logic and lifecycle methods.
 
-Hooks allow developers to use state and other React features in functional components without the need for classes. They provide a more direct way to use React concepts like state, context, refs, and lifecycle methods, simplifying component logic and making it easier to understand and maintain.
+Hooks allow developers to use state and other React features in functional components without needing classes. They provide a more direct way to use React concepts like state, context, refs, and lifecycle methods, simplifying component logic and making it easier to understand and maintain.
+
+React Hooks are functions that allow developers to use state and other React features in functional components. They enable state and lifecycle features in functional components, reducing the need for class components.
+
+In React, a "hook" refers to a special function that allows you to use state and other React features in functional components. React hooks were introduced in React version 16.8 to enable functional components to manage state and side effects, traditionally the domain of class components.
+
+A Hook is a special function that lets you "hook into" React Feature. For example: useState is a Hook that lets you add react State to Function Components. If you write a function component and realize you need to add some state to it, previously you had to convert it to a class. now you can use a hook inside the existing function component.
+
+Hooks are the new feature introduced in the React 16.8 version. It allows you to use state and other react features without writing a class. Hooks are the functions that “hook into” react state and lifecycle features from function components. It doesn’t work inside classes. Hooks should always be used at the top level of the react functions. Node version 6 or above. NPM version 5.2 or above is the minimum requirement.
+
+## Rules Using In Hook
+
+1. Always Write It Inside The Component Or Function.
+2. Component name must be PascalCase (First Letter Should Be UpperCase)
+3. We Can Directly Import Or We Can Directly Write It Using React.hookName
+4. Don't call Hooks inside loops, conditions, or nested functions.
 
 ## What are state variables in react? How are they different from normal variables? How do we decide when to use states and when to use normal variables?
 
@@ -119,3 +134,109 @@ export const App = () => {
 ```
 ## useRef Hook In React
 
+The useRef hook in React is used to create a mutable ref object whose .current property can hold a mutable value that persists across renders. It allows you to access DOM nodes or React elements directly within functional components, among other use cases.
+
+```jsx
+import React, { useRef, useState } from 'react';
+export const App = () => {
+  const name = useRef();
+  const email = useRef();
+  const [obj, SetObj] = useState({});
+  const func1 = (e) => {
+    e.preventDefault();
+    let obj1 = {
+      name: name.current.value,
+      email: email. current.value,
+    }
+    SetObj(obj1);
+  }
+  return <>
+    <form onSubmit={func1}>
+      <input type = "text" placeholder='name' ref={name} />
+      <input type='text' placeholder='email' ref={email} />
+      <input type='submit' />
+    </form>
+    <p>{obj.name}</p>
+    <p>{obj.email}</p>
+  </>
+}
+```
+## Difference Between Controlled & Uncontrolled Component
+
+### Controlled Components
+
+In a controlled component, the form data is managed by the state of the React component. The value of the form elements is controlled by the state, and any changes to the form data are handled by React’s state updates.
+
+1. The component's state is the "single source of truth" for the form data.
+
+2. Form data is handled through React state and event handlers.
+
+3. The form elements receive their values from the state and notify the state of changes.
+
+```jsx
+import React, { useState } from 'react';
+
+const ControlledFormExample = () => {
+  const [value, setValue] = useState('');
+
+  return (
+    <input
+      type="text"
+      value={value}
+      onChange={(e) => setValue(e.target.value)}
+    />
+  );
+};
+```
+
+### Uncontrolled Components
+
+In an uncontrolled component, the form data is managed by the DOM itself rather than by the React state. The component does not directly control the form data but instead accesses the DOM elements when needed.
+
+1. The form data is managed by the DOM.
+
+2. Form data is accessed via refs to interact with the DOM directly.
+
+3. Changes are not immediately reflected in the state.
+
+```jsx
+import React, { useRef } from 'react';
+
+const UncontrolledFormExample = () => {
+  const inputRef = useRef();
+
+  return (
+    <input
+      type="text"
+      ref={inputRef}
+    />
+  );
+};
+```
+## useCallback Hook In React JS
+
+The useCallback hook in React is a powerful tool for optimizing performance in functional components. Here's a detailed explanation of what it does and how to use it effectively. useCallback is a React hook that returns a memoized version of a callback function. This means that the function is only recreated when its dependencies change, which can help prevent unnecessary re-renders and improve performance. 
+
+When you pass a callback function as a prop to a child component, a new instance of the function is created every time the parent component re-renders. This can cause the child component to re-render unnecessarily, even if the actual logic of the callback hasn’t changed. By using useCallback, you can ensure that the callback function reference stays the same between renders unless its dependencies change.
+
+### useCallback Example
+
+```jsx
+import React, { useCallback, useState } from 'react';
+export const App = () => {
+  const dataItem  = ["Maks", "Void", "Lipun", "John", "Montu", "Rayan", "Somu"];
+  const [show, SetShow] = useState([]);
+  const func = useCallback(() => {
+    SetShow(dataItem);
+  },[dataItem]);
+  return <>
+    <button onClick={func}>Click Here</button>
+    <div>
+      {show.map((item, index)=>(
+        <p key={index}>{item}</p>
+      ))}
+    </div>
+    <p>Total Item: {show.length}</p>
+  </>
+}
+```
