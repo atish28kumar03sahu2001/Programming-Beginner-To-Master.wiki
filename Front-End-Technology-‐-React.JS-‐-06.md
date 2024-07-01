@@ -68,3 +68,54 @@ By default, it runs both after the first render and after every update. The useE
 if you are familiar with the react class lifecycle method you can think of the useEffect hook as `componentDidMount`, `componentDidUpdate`, and `componentWillUnmount` combined.
 
 ### useEffect Example - 01
+```jsx
+import React, { useEffect, useState } from 'react';
+export const App = () => {
+  const [name, SetName] = useState();
+  const func1 = () => {
+    SetName("Maks Void!");
+  }
+  useEffect(()=>{
+   if(name === "Maks Void!") {
+    alert("Name Updated");
+   } else {
+    alert("Name Not Updated");
+   }
+},[name])
+  return <>
+      <button onClick={func1}>Click Me</button>
+      <p>{name}</p>
+    </>
+}
+```
+### useEffect Example - 02
+```jsx
+import React, { useEffect, useState } from 'react';
+export const App = () => {
+  const [posts, setPosts] = useState([]);
+  useEffect(() => {
+    const func1 = async () => {
+      try {
+        const res = await fetch("https://jsonplaceholder.typicode.com/posts");
+        const data = await res.json();
+        setPosts(data);
+      } catch (error) {
+        console.error("Error Fetching The Post : ", error);
+      }
+    }
+    func1();
+  }, [])
+  return <>
+    <h1>Posts</h1>
+    <ul>
+      {posts.map(post => (
+        <li key={post.id}>
+          <p>{post.title}</p>
+        </li>
+      ))}
+    </ul>
+  </>
+}
+```
+## useRef Hook In React
+
