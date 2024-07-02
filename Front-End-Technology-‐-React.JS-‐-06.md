@@ -241,7 +241,7 @@ export const App = () => {
 
 The useMemo hook in React is a performance optimization tool that allows you to memoize the result of a computation. This means that React will remember the result of a function and only recompute it when one of its dependencies changes. This can help prevent expensive calculations from being performed on every render. 
 
-If you have a computationally expensive calculation, you can use useMemo to memoize the result so that the calculation is only performed when necessary. If you want to ensure that an object or function reference stays the same between renders unless certain dependencies change, you can use useMemo to achieve this. This can be useful for avoiding unnecessary re-renders of child components that depend on these objects.
+If you have a computationally expensive calculation, you can use useMemo to memoize the result so that the calculation is only performed when necessary. If you want to ensure that an object or function reference stays the same between renders unless certain dependencies change, you can useMemo to achieve this. This can be useful for avoiding unnecessary re-renders of child components that depend on these objects.
 
 ### useMemo Hook Example 01
 
@@ -305,4 +305,53 @@ const App = () => {
 };
 
 export default App;
+```
+
+## More On useMemo Hook
+
+The useMemo Hook in React is used to memoize values. It memoizes the result of a function so that the function is only called when one of the dependencies has changed. This can be useful for optimizing performance in React by preventing expensive computations from being re-executed unnecessarily.
+
+The useMemo Hook in React optimizes performance by memoizing the result of a function and only re-computing the result if one of the dependencies has changed. This can prevent expensive computations from being re-executed unnecessarily, improving the overall performance of your application.
+
+1. Memorization
+
+useMemo memoizes the result of a function. This means that if the inputs (dependencies) to the function are the same, useMemo will return the cached result instead of re-executing the function.
+
+2. Dependency Tracking
+
+useMemo tracks the dependencies of the memoized value. If any of the dependencies change, useMemo will recompute the value the next time the component renders.
+
+3. Avoiding Unnecessary Calculations
+
+By memoizing the result of a function, useMemo can prevent unnecessary calculations. For example, if a function is called in a component but the result does not change between renders, useMemo ensures that the function is only called once and the cached result is used instead.
+
+4. Optimizing Performance
+
+By reducing the number of unnecessary computations, useMemo can optimize the performance of your application, especially in scenarios where expensive calculations are involved or when the result of a calculation depends on state or props.
+
+### useMemo Hook Example 03
+
+```jsx
+import React, {useState, useMemo} from 'react';
+function Example() {
+    const [count, setCount] = useState(0);
+    const expensive = () => {
+        console.log("Calculating...");
+        let result = 0;
+        for(let i = 0; i < 100000000; i++) {
+            result += i;
+        }
+        return result;
+    }
+    const memorization = useMemo(() => expensive(),[count]);
+
+    return (
+        <div>
+            <p>Count: {count}</p>
+            <p>Expense Value: {memorization}</p>
+            <button onClick={()=>setCount(count + 1)}>Increment</button>
+        </div>
+    );
+}
+export default Example;
 ```
