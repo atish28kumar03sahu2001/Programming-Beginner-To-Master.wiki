@@ -67,3 +67,32 @@ export const Box = <T extends Name>({name, mail}:{name: T, mail: string}) => {
     );
 }
 ```
+# Hooks In React TypeScript
+
+## useState Hook
+
+```tsx
+import { FormEvent, useState } from "react";
+interface Person {
+  name: string,
+  age: number
+}
+export const App = () => {
+  const [user, setUser] = useState<Person>();
+  const SubmitHandler = (e: FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    console.log(user);
+  }
+  return (
+    <>
+      <h1>React TypeScript</h1>
+      <form onSubmit={SubmitHandler}>
+       <input placeholder="Enter Age" type="number" value={user?.age || ""} onChange={(e) => setUser(prev => ({...prev!, age: Number(e.target.value)}))} />
+       <input placeholder="Enter Name" type="text" value={user?.name || ""} onChange={(e) => setUser(prev => ({...prev!, name: e.target.value}))} />
+       <button type="submit">Submit</button>
+      </form>
+    </>
+  );
+}
+
+```
