@@ -96,3 +96,38 @@ export const App = () => {
 }
 
 ```
+## useEffect Hook
+```tsx
+import { useEffect, useState } from "react";
+
+interface Data {
+  id: number, name: string
+}
+export const App = () => {
+  const [data, setData] = useState<Data[]>([])
+  useEffect(() => {
+    const fetchData = async () => {
+      try {
+        const response = await fetch("Link");
+        const data: Data[] = await response.json();
+        setData(data);
+      } catch (error) {
+        console.log(error);
+      }
+    }
+    fetchData();
+  },[])
+  return (
+    <>
+      <h1>Fetched Data</h1>
+      <ul>
+        {
+          data.map(item => (
+            <li key={item.id}>{item.name}</li>
+          ))
+        }
+      </ul>
+    </>
+  );
+}
+```
