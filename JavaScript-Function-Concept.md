@@ -36,7 +36,7 @@ All modern browsers support running JavaScript in "Strict Mode". You will learn 
 
 The lifetime of a JavaScript variable starts when it is declared. Function (local) variables are deleted when the function is completed. In a web browser, global variables are deleted when you close the browser window (or tab). Function arguments (parameters) work as local variables inside functions.
 
-## Lexical Scope, Global Scope, Function Scope, Block Scope, Local Scope
+## Lexical Scope, Global Scope, Function Scope, Block Scope, Local Scope, Script Scope, Module Scope
 
 ### Lexical Scope [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/c39df1797a1b7f111fc439ff9d7f4973084b0051/JavaScript%20More/func3.js)
 
@@ -56,7 +56,7 @@ Variables declared Globally (outside any function) have Global Scope. Global var
 
 ### Block Scope [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/c39df1797a1b7f111fc439ff9d7f4973084b0051/JavaScript%20More/func6.js)
 
-With the introduction of ES6, the let and const keywords allow variables to be block-scoped. Variables declared using let or const are limited to the block (enclosed by curly braces) in which they are defined. Before ES6 (2015), JavaScript had only Global Scope and Function Scope. 
+With the introduction of ES6, the let and const keywords allow variables to be block-scoped. Variables declared using let or const are limited to the block (enclosed by curly braces) in which they are defined. Before ES6 (2015), JavaScript had only Global and Function scopes. 
 ES6 introduced two important new JavaScript keywords: let and const. These two keywords provide Block Scope in JavaScript. Variables declared inside a { } block cannot be accessed from outside the block: Variables declared with the var keyword can NOT have block scope. Variables declared inside a { } block can be accessed from outside the block.
 
 ### Local Scope [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/c39df1797a1b7f111fc439ff9d7f4973084b0051/JavaScript%20More/func7.js)
@@ -66,6 +66,29 @@ Local scope in JavaScript refers to the scope that is created within a function.
 Local scope is the context within which a variable is accessible, defined by the boundaries of a function. Variables declared with var, let, or const inside a function are confined to that function and are not visible or accessible from outside the function. 
 
 Variables declared within a JavaScript function, become LOCAL to the function. Local variables have Function Scope: They can only be accessed from within the function. Since local variables are only recognized inside their functions, variables with the same name can be used in different functions. Local variables are created when a function starts and deleted when the function is completed.
+
+### Script Scope
+
+Script scope is utilized when variables are declared using `let` and `const` in one file but are accessed and manipulated in another file. This scenario exemplifies the concept of script scope.
+
+### Module Scope
+
+Module scope refers to the scope within a JavaScript module. When using the module system (e.g., ES6 modules with import and export), each module has its scope. Variables and functions declared in one module are not accessible in another module unless they are explicitly exported and imported.
+
+```javascript
+// module1.js
+const moduleScopedVar = "I'm a module scoped variable";
+
+export function getModuleScopedVar() {
+  return moduleScopedVar;
+}
+
+// module2.js
+import { getModuleScopedVar } from './module1.js';
+
+console.log(getModuleScopedVar()); // "I'm a module scoped variable"
+console.log(moduleScopedVar); // Error: moduleScopedVar is not defined
+```
 
 ## Difference Between this.a & window.a
 
