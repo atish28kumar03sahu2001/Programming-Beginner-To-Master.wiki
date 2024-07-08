@@ -27,3 +27,47 @@ The useReducer Hook in React is used to manage complex state logic more centrall
 1. useState: For simple state management, useState may be more performant as it does not involve the additional overhead of a reducer function.
 
 2. useReducer: For complex state management, useReducer may be more performant as it can lead to more efficient updates, especially when the state logic involves multiple actions and transitions.
+
+# useReducer Example 01
+
+## Create A Reducer Function
+```jsx
+export const initialState = {
+    count: 0
+}
+
+export const Reducer = (state, action) => {
+    switch(action.type) {
+        case "Increment":
+            return {
+                count: state.count += 1
+            }
+        
+        case "Decrement":
+            return {
+                count: state.count -= 1
+            }
+
+        default:
+            throw new Error();
+    }
+}
+```
+## Use The Reducer Function Using useReducer
+```jsx
+import { useReducer } from "react";
+import { Reducer, initialState } from "./Reducer";
+
+export const Exp1 = () => {
+    const [state, dispatch] = useReducer(Reducer, initialState);
+    return(
+        <>
+            <div style={{border:"2px solid black",margin:"10px",padding:"10px",display:"flex"}}>
+                <button style={{margin:"10px"}} onClick={()=> dispatch({type:"Increment"})}>+</button>
+                <p>{state.count}</p>
+                <button style={{margin:"10px"}} onClick={()=> dispatch({type:"Decrement"})}>-</button>
+            </div>
+        </>
+    );
+}
+```
