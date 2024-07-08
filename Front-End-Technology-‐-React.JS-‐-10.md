@@ -71,3 +71,136 @@ export const Exp1 = () => {
     );
 }
 ```
+
+# useReducer Example 02
+
+## Create Action Statements
+
+```jsx
+export const CREATE = "Create";
+export const MAP = "Map";
+export const FILTER = "Filter";
+export const REDUCE = "Reducer";
+```
+
+## Create Reducer Function
+
+```jsx
+import { CREATE, FILTER, MAP, REDUCE } from "./ActionType";
+
+export const InitialState = {
+    array: [],
+    result: null
+};
+
+export const Reducer = (state, action) => {
+    switch(action.type) {
+        case CREATE:
+            return {
+                ...state,
+                array: [...state.array, action.payload]
+            }
+
+        case MAP:
+            return {
+                ...state,
+                array: state.array.map(action.payload)
+            }
+
+        case FILTER:
+            return {
+                ...state,
+                array: state.array.filter(action.payload).map(item => item * item)
+            }
+
+        case REDUCE:
+            return{
+                ...state,
+                result: state.array.reduce(action.payload, 0)
+            }
+    }
+}
+```
+
+## Use The Reducer Function Using useReducer
+
+```jsx
+import { useReducer, useState } from "react";
+import { InitialState, Reducer } from "./Components/Reducer";
+import { CREATE, DISPLAY, FILTER, MAP, REDUCE } from "./Components/ActionType";
+
+export const App = () => {
+
+  const [IP, SetIP] = useState("");
+  const [state, dispatch] = useReducer(Reducer, InitialState);
+
+  const SubmitHandler = (e) => {
+    e.preventDefault();
+    const Value = parseInt(IP);
+
+    dispatch({
+      type: CREATE,
+      payload: Value,
+    });
+
+    SetIP("");
+  };
+
+  const MapHandler = () => {
+    dispatch({
+      type: MAP,
+      payload: (item) => Number(item) * 2
+    });
+  };
+
+  const FilterHandler = () => {
+    dispatch({
+      type: FILTER,
+      payload: (item) => Number(item % 2 === 0)
+    })
+  }
+
+  const ReduceHandler = () => {
+    dispatch({
+      type: REDUCE,
+      payload: (acc, item) => Number(acc + item),
+    })
+  }
+
+  return (
+    <>
+      <h1>React Front-End Development</h1>
+
+      <div>
+        <form onSubmit={SubmitHandler}>
+          <input type="text" placeholder="Enter Array Element" onChange={(e)=>SetIP(e.target.value)} value={IP} />
+          <input type="submit" value="Submit" />
+        </form>
+      </div>
+      <div>
+        <h2>Array</h2>
+        <div>
+          <button onClick={MapHandler}>Map</button>
+          <button onClick={FilterHandler}>Filter</button>
+          <button onClick={ReduceHandler}>Reducer</button>
+        </div>
+        <div style={{display: "flex"}}>
+          {state.array.map((item, index) => (
+            <div key={index}>
+              <p style={{margin: "10px"}}>{item}</p>
+            </div>
+          ))}
+        </div>
+        <div>
+          {state.result !== null &&(
+            <div>
+              {state.result}
+            </div>
+          )}
+        </div>
+      </div>
+    </>
+  );
+}
+export default App;
+```
