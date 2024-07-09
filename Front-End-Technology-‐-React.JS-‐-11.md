@@ -68,4 +68,160 @@ Redux is a predictable state container for JavaScript applications, primarily us
 
 2. You can use useDispatch to dispatch actions directly in your component without having to use the connect higher-order component.
 
-Add from page number 32
+# Redux Example 01
+
+## Create Actions 
+
+```jsx
+export const ADD_TODO = 'ADD_TODO';
+export const DELETE_TODO = 'DELETE_TODO';
+export const UPDATE_TODO = 'UPDATE_TODO';
+export const SET_CURRENT_TODO = 'SET_CURRENT_TODO';
+
+export const addTodo = (todo) => ({
+  type: ADD_TODO,
+  payload: todo,
+});
+
+export const deleteTodo = (id) => ({
+  type: DELETE_TODO,
+  payload: id,
+});
+
+export const updateTodo = (todo) => ({
+  type: UPDATE_TODO,
+  payload: todo,
+});
+
+export const setCurrentTodo = (todo) => ({
+  type: SET_CURRENT_TODO,
+  payload: todo,
+});
+```
+
+## Create Reducers
+
+```jsx
+import { ADD_TODO, DELETE_TODO, UPDATE_TODO, SET_CURRENT_TODO } from './actions';
+
+const initialState = {
+  todos: [],
+  currentTodo: null,
+};
+
+const todoReducer = (state = initialState, action) => {
+  switch (action.type) {
+    case ADD_TODO:
+      return {
+        ...state,
+        todos: [...state.todos, { id: Date.now(), text: action.payload }],
+      };
+    case DELETE_TODO:
+      return {
+        ...state,
+        todos: state.todos.filter((todo) => todo.id !== action.payload),
+      };
+    case UPDATE_TODO:
+      return {
+        ...state,
+        todos: state.todos.map((todo) =>
+          todo.id === action.payload.id ? action.payload : todo
+        ),
+        currentTodo: null,
+      };
+    case SET_CURRENT_TODO:
+      return {
+        ...state,
+        currentTodo: action.payload,
+      };
+    default:
+      return state;
+  }
+};
+
+export default todoReducer;
+```
+
+## Create Store
+
+```jsx
+import { createStore } from 'redux';
+import todoReducer from './reducers';
+
+const store = createStore(todoReducer);
+
+export default store;
+```
+
+## Apply The Reducers Using useSelector and useDispatch
+
+```jsx
+import React, { useState, useEffect } from 'react';
+import { useSelector, useDispatch } from 'react-redux';
+import { addTodo, deleteTodo, updateTodo, setCurrentTodo } from '../actions';
+
+const TodoApp = () => {
+  const [text, setText] = useState('');
+  const todos = useSelector((state) => state.todos);
+  const currentTodo = useSelector((state) => state.currentTodo);
+  const dispatch = useDispatch();
+
+  useEffect(() => {
+    if (currentTodo) {
+      setText(currentTodo.text);
+    } else {
+      setText('');
+    }
+  }, [currentTodo]);
+
+  const handleAddOrUpdateTodo = () => {
+    if (currentTodo) {
+      dispatch(updateTodo({ ...currentTodo, text }));
+    } else {
+      dispatch(addTodo(text));
+    }
+    setText('');
+  };
+
+  return (
+    <div>
+      <h1>Todo List</h1>
+      <input
+        type="text"
+        value={text}
+        onChange={(e) => setText(e.target.value)}
+      />
+      <button onClick={handleAddOrUpdateTodo}>
+        {currentTodo ? 'Update Todo' : 'Add Todo'}
+      </button>
+      <ul>
+        {todos.map((todo) => (
+          <li key={todo.id}>
+            {todo.text}
+            <button onClick={() => dispatch(deleteTodo(todo.id))}>Delete</button>
+            <button onClick={() => dispatch(setCurrentTodo(todo))}>Update</button>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+};
+
+export default TodoApp;
+```
+## Connect The React & Redux
+
+```jsx
+import React from 'react';
+import ReactDOM from 'react-dom';
+import { Provider } from 'react-redux';
+import store from './store';
+import TodoApp from './components/TodoApp';
+
+ReactDOM.render(
+  <Provider store={store}>
+    <TodoApp />
+  </Provider>,
+  document.getElementById('root')
+);
+```
