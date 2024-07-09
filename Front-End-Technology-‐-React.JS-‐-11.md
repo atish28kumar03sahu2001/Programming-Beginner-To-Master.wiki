@@ -225,3 +225,161 @@ ReactDOM.render(
   document.getElementById('root')
 );
 ```
+
+## Explain The Concept Of MiddleWare In Redux
+
+In Redux, middleware provides a way to interact with actions that are dispatched to the Redux store before they reach the reducer. It sits between the dispatch of an action and the moment it reaches the reducer, allowing you to intercept, modify, or delay actions.
+
+Middleware in Redux follows a chain of responsibility pattern, where each middleware in the chain can process an action and pass it along to the next middleware, or stop the chain by not calling the next middleware.
+
+### Creating Middleware
+
+Middleware is created as a function that takes a store object as an argument. It returns another function that takes the next function as an argument. This function returns another function that takes the action being dispatched as an argument.
+
+### Applying Middleware
+
+Middleware is applied to the Redux store when it is created. You can use the applyMiddleware function from Redux to apply middleware to the store.
+
+### Using Middleware
+
+When an action is dispatched, it will first pass through the middleware before reaching the reducer. The middleware can then log the action, modify it, or perform other actions before passing it along to the next middleware or the reducer.
+
+Middleware is commonly used in Redux for tasks such as logging actions, handling asynchronous actions (using middleware like Redux Thunk or Redux Saga) or adding additional functionality to actions.
+
+## Middleware Concept In React Redux
+
+### Create The Redux Store
+
+```jsx
+import { createStore, applyMiddleware } from 'redux';
+import thunk from 'redux-thunk';
+import { composeWithDevTools } from 'redux-devtools-extension';
+import rootReducer from './reducers';
+
+const store = createStore(
+  rootReducer,
+  composeWithDevTools(applyMiddleware(thunk))
+);
+
+export default store;
+```
+
+### Create The Reducer
+
+```jsx
+const initialState = {
+  loading: false,
+  users: [],
+  error: ''
+};
+
+const usersReducer = (state = initialState, action) => {
+  switch (action.type) {
+    case 'FETCH_USERS_REQUEST':
+      return { ...state, loading: true };
+    case 'FETCH_USERS_SUCCESS':
+      return { loading: false, users: action.payload, error: '' };
+    case 'FETCH_USERS_FAILURE':
+      return { loading: false, users: [], error: action.payload };
+    default:
+      return state;
+  }
+};
+
+export default usersReducer;
+```
+
+### Connect The usersReducer To rootReducer
+
+```jsx
+import { combineReducers } from 'redux';
+import usersReducer from './usersReducer';
+
+const rootReducer = combineReducers({
+  users: usersReducer
+});
+
+export default rootReducer;
+```
+
+### Create Action Creators
+
+```jsx
+import axios from 'axios';
+
+export const fetchUsers = () => {
+  return async (dispatch) => {
+    dispatch({ type: 'FETCH_USERS_REQUEST' });
+    try {
+      const response = await axios.get('https://jsonplaceholder.typicode.com/users');
+      dispatch({ type: 'FETCH_USERS_SUCCESS', payload: response.data });
+    } catch (error) {
+      dispatch({ type: 'FETCH_USERS_FAILURE', payload: error.message });
+    }
+  };
+};
+```
+### Connect Redux To React
+
+```jsx
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import { Provider } from 'react-redux';
+import store from './store';
+import App from './App';
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(
+  <Provider store={store}>
+    <App />
+  </Provider>
+);
+```
+### Create The React Components
+
+```jsx
+import React, { useEffect } from 'react';
+import { useSelector, useDispatch } from 'react-redux';
+import { fetchUsers } from '../store/actions/usersActions';
+
+const UsersList = () => {
+  const dispatch = useDispatch();
+  const usersState = useSelector((state) => state.users);
+
+  useEffect(() => {
+    dispatch(fetchUsers());
+  }, [dispatch]);
+
+  return (
+    <div>
+      {usersState.loading && <p>Loading...</p>}
+      {usersState.error && <p>Error: {usersState.error}</p>}
+      <ul>
+        {usersState.users.map((user) => (
+          <li key={user.id}>{user.name}</li>
+        ))}
+      </ul>
+    </div>
+  );
+};
+
+export default UsersList;
+```
+
+### Connect UsersList To App
+
+```jsx
+import React from 'react';
+import UsersList from './components/UsersList';
+
+const App = () => {
+  return (
+    <div className="App">
+      <h1>User List</h1>
+      <UsersList />
+    </div>
+  );
+};
+
+export default App;
+```
