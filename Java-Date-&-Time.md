@@ -1,4 +1,4 @@
-## Java Date & Time Methods [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/471ba6b612ea3198dabdb3d3fa29ea5e5317b864/Java/Java31.java) [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/471ba6b612ea3198dabdb3d3fa29ea5e5317b864/Java/Java31.java) [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/471ba6b612ea3198dabdb3d3fa29ea5e5317b864/Java/Java33.java)
+## Java Date & Time Methods [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/471ba6b612ea3198dabdb3d3fa29ea5e5317b864/Java/Java31.java) [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/471ba6b612ea3198dabdb3d3fa29ea5e5317b864/Java/Java32.java) [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/471ba6b612ea3198dabdb3d3fa29ea5e5317b864/Java/Java33.java)
 
 1. getTime();
 
