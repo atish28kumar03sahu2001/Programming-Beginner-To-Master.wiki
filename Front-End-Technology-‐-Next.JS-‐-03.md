@@ -111,3 +111,50 @@ Client Components are for interactive UI elements and are rendered on the client
 **Not Allowed:** useState, useEffect, useReducer, useContext, useLayoutEffect, client-side logic, handling user interactions directly.
 
 Server Components are for static content and data fetching and are rendered on the server. Server Components fetch data during the initial render, use server-side resources, and render static content.
+
+## Client Component Example
+
+```jsx
+'use client';
+import { useState } from "react";
+const Count = () => {
+    const [val, setVal] = useState(0)
+    return (
+        <>
+            <button onClick={() => setVal(val + 1)}>+</button>
+            <p>{val}</p>
+            <button onClick={() => setVal(val - 1)}>-</button>
+        </>
+    );
+}
+export default Count;
+```
+```jsx
+import Count from "./Count";
+export default function Home() {
+  return (
+    <>
+      <h1>Welcome To Next.JS Course 2024</h1>
+      <Count />
+    </>
+  );
+}
+```
+## Server Component Example
+```jsx
+export default function Home() {
+  let ar = ["MAKS", "VOID", "LIPUN", "AKS", "LKS"]
+  return (
+    <>
+      <h1>Welcome To Next.JS Course 2024</h1>
+      {
+        ar.map((value, index) => (
+          <div key={index}>
+            <p>{value}</p>
+          </div>
+        ))
+      }
+    </>
+  );
+}
+```
