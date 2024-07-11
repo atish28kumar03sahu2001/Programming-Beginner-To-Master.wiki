@@ -15,7 +15,7 @@
 15. caching and revalidating
 16. data fetching in client components using useEffect and SWR
 17. Project1: Recipe App project
-18. Project2: Blog App
+18. Project2: Blog App using API Routes
 19. server actions in server components
 20. server actions in client components
 21. Project3: user in management app using server actions
