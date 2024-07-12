@@ -18,4 +18,22 @@ For Server-Side Navigation we used `import { redirect } from "next/navigation";`
 
 ![image](https://github.com/user-attachments/assets/3acb8d16-903c-4fa8-9ffe-cc921aead382)
 
+The `usePathname` hook is a part of the `next/navigation` package where you can see the path name of any page. The `useSearchParams` hook is a part of the `next/navigation` package where you can see the param value using the `.get()` method.
 
+### Example 01 - Client Component
+
+![image](https://github.com/user-attachments/assets/064f2140-0262-4e1a-bd5f-b50ba40a2302)
+
+In the Server-Side Component, we use the `params` parameter to know the path name in the cmd console. In the Server-Side Component, we use the `searchParams` to find the param value in the cmd console.
+
+### Example 02.1 - Server Component
+
+![image](https://github.com/user-attachments/assets/4f7f1ac6-14ed-4a60-848c-834ee5799ace)
+
+### Example 02.2 - Server Component
+
+![image](https://github.com/user-attachments/assets/e7ceeac4-6a59-4bc0-a800-b488a2305e7e)
+
+### Example 02.3 - Server Component
+
+![image](https://github.com/user-attachments/assets/dcbe6246-9f83-45f4-896d-2a95e9723561)
