@@ -44,13 +44,15 @@ An object that represents a single moment in time in a platform-independent form
 
 1. Definition: null is an assignment value. It can be assigned to a variable to represent "no value" or "empty."
 2. Type: The type of null is an object (this is a well-known bug in JavaScript).
-3. Usage: It is used when you want to intentionally indicate that a variable should have no value.
+3. Usage: It is used when you want to indicate that a variable should have no value intentionally.
 
+```jsx
 let value = null;
 
 console.log(value); // null
 
 console.log(typeof value); // "object"
+```
 
 ### Undefined
 
@@ -58,18 +60,22 @@ console.log(typeof value); // "object"
 2. Type: The type of undefined is undefined.
 3. Usage: It is the default value of variables that have just been declared or for function arguments that were not provided.
 
+```jsx
 let value;
 
 console.log(value); // undefined
 
 console.log(typeof value); // "undefined"
+```
 
 ### Undeclared
 
 1. Definition: undeclared variables are those that have not been declared at all using var, let, or const.
 2. Usage: Attempting to access an undeclared variable will result in a ReferenceError.
 
+```jsx
 console.log(nonExistentVar); // ReferenceError: nonExistentVar is not defined
+```
 
 ### Key Differences
 
@@ -86,6 +92,8 @@ console.log(nonExistentVar); // ReferenceError: nonExistentVar is not defined
 
    * Accessing a null or undefined variable does not throw an error but may result in null or undefined values respectively.
    * Accessing an undeclared variable throws a ReferenceError.
+
+```jsx
 
 // null example
 
@@ -111,6 +119,8 @@ try {
 
 }
 
+```
+
 ### Use Cases
 
 1. null: Use `null` when you want to explicitly clear a variable, indicating it has no value.
@@ -125,7 +135,7 @@ try {
 
 * Primitive Data Types: Primitive data types are immutable and are stored directly in memory. They include number, string, boolean, null, undefined, symbol, and bigint.
 
-* Non-Primitive Data Types: Non-primitive data types are mutable and are stored as references in memory. They include objects, arrays, functions, and data, among others.
+* Non-Primitive Data Types: Non-primitive data types are mutable and stored as memory references. They include objects, arrays, functions, and data, among others.
 
 ### Mutability
 
@@ -153,7 +163,7 @@ try {
 
 ## Operators In JavaScript
 
-Before you know about an operator first you need to know about what is operand. An Operand is the input values that are used Operator to create a resultant output. An Operator is used to operate on an Operand of any type.
+Before you know about an operator, you need to know about an operand. An Operand is the input values that are used by an Operator to create a resultant output. An Operator can operate on an Operand of any type.
 
 ### Unary Operator [Click Here](https://github.com/atishksahuoff2831/Programming-Beginner-To-Master/blob/53d516854a630bc77c4010d0a4feb6e26123e471/JavaScript/JS25.js)
 
